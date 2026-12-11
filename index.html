@@ -238,6 +238,40 @@ details.app>summary::-webkit-details-marker{display:none}
 details.app>summary::after{content:"+";font:500 22px/1 var(--f-mono)}
 details.app[open]>summary::after{content:"–"}
 details.app .in{padding:2px 0 26px}
+.fig{margin:10px 0 34px;border:1px solid var(--ink);background:var(--card);padding:20px 22px}
+.fig h3{margin:0 0 4px;font:600 19px/1.2 var(--f-body);text-transform:none;letter-spacing:0}
+.fig .fsub{margin:0 0 16px;font-size:13.5px;color:var(--mute)}
+.fig .fcap{margin:14px 0 0;font:500 11px/1.5 var(--f-mono);letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}
+.eras{list-style:none;margin:0;padding:0}
+.eras li{display:grid;grid-template-columns:96px 1fr;gap:0 30px;padding:7px 0;position:relative}
+.eras .y{font:500 12px/1.3 var(--f-mono);letter-spacing:.05em;padding-top:12px;text-align:right}
+.eras .c{border:1px solid var(--rule);background:var(--paper);padding:10px 14px;position:relative}
+.eras .c b{display:block;font-size:14.5px}
+.eras .c span{display:block;font-size:13px;color:var(--mute);margin-top:2px}
+.eras .c::before{content:"";position:absolute;left:-20px;top:17px;width:9px;height:9px;border-radius:50%;background:var(--mute)}
+.eras li.cur .c{border-color:var(--red);border-width:2px}
+.eras li.cur .c::before{background:var(--red)}
+.hb-g{margin-top:14px}
+.hb-g h4{margin:0 0 8px;font:600 13px var(--f-body);text-transform:none}
+.hb-r{display:grid;grid-template-columns:minmax(120px,230px) 1fr 62px;gap:10px;align-items:center;margin:6px 0;font-size:13.5px}
+.hb-t{background:rgba(22,19,15,.06);height:16px;position:relative}
+.hb-b{display:block;height:100%;background:#b9b5a6}
+.hb-b.hi{background:var(--red)}
+.hb-r b{font:600 13px var(--f-mono);text-align:right;font-variant-numeric:tabular-nums}
+.fig svg{display:block;width:100%;height:auto}
+.fig .svgw{overflow-x:auto}
+.fig .svgw svg{min-width:560px}
+.flow .fl-row{display:grid;gap:14px;margin:0}
+.flow .fl-row.c2{grid-template-columns:1fr 1fr}
+.flow .fl-box{border:1px solid var(--ink);background:var(--paper);padding:10px 14px;font-size:13.5px}
+.flow .fl-box b{display:block;font-size:14px;margin-bottom:3px}
+.flow .fl-box span{display:block;color:var(--mute);font-size:12.5px}
+.flow .fl-row+.fl-row,.flow .fl-ar+.fl-row{margin-top:14px}
+.flow .fl-box.soft{background:var(--paper-deep)}
+.flow .fl-ar{display:grid;gap:14px;margin:4px 0;font:500 11px var(--f-mono);letter-spacing:.04em;text-transform:uppercase;color:var(--mute);text-align:center}
+.flow .fl-ar.c2{grid-template-columns:1fr 1fr}
+.flow .fl-lbl{margin:12px 0 6px;font:500 11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+@media(max-width:640px){.flow .fl-row.c2,.flow .fl-ar.c2{grid-template-columns:1fr}.hb-r{grid-template-columns:1fr 54px}.hb-r .hb-t{grid-column:1/3;order:3}.eras li{grid-template-columns:70px 1fr}}
 .src li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:6px 16px;padding:13px 0;border-bottom:1px solid var(--rule)}
 .src .id{font:600 16px var(--f-display);color:var(--red-text)}
 .src .t{font-weight:600}
@@ -3850,7 +3884,7 @@ const REVIEWS=[{
  "status": "reviewed",
  "reviewer": "Team",
  "reviewed": "2026-12",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "keywords": [
   {
    "k": "summit",
@@ -3921,6 +3955,26 @@ const REVIEWS=[{
    "k": "net-loss",
    "en": "Net loss filed",
    "uk": "Заявлений чистий збиток"
+  },
+  {
+   "k": "membership-bundle",
+   "en": "Annual membership (People)",
+   "uk": "Річне членство (People)"
+  },
+  {
+   "k": "synergy-forums",
+   "en": "Synergy forum predecessor",
+   "uk": "Попередник: форуми «Синергії»"
+  },
+  {
+   "k": "price-history",
+   "en": "Price history",
+   "uk": "Історія цін"
+  },
+  {
+   "k": "trademark",
+   "en": "Trademark MC 2.0",
+   "uk": "Торгова марка MC 2.0"
   }
  ],
  "tagline": {
@@ -3929,12 +3983,12 @@ const REVIEWS=[{
  },
  "strip": {
   "what": {
-   "en": "A brand of business summits, clubs and an education platform led by Grigory Avetov. Two sellers: OOO Megacampus in Moscow (platform access for Russian-speaking buyers) and MEGACAMPUS EVENTS L.L.C in Dubai (summit tickets for international buyers). Dubai summits took place on 2–3 Dec 2024 and 18–22 Nov 2026.",
-   "uk": "Бренд бізнес-самітів, клубів і освітньої платформи, яким керує Григорій Аветов. Два продавці: ТОВ «Мегакампус» у Москві (доступ до платформи для російськомовних покупців) і MEGACAMPUS EVENTS L.L.C у Дубаї (квитки на саміт для міжнародних покупців). Саміти в Дубаї відбулися 2–3 груд. 2024 і 18–22 лист. 2026."
+   "en": "A brand of business summits, clubs and an education platform led by Grigory Avetov. It has changed what it sells five times since 2019: a course subscription, a creator platform, Moscow summits and clubs, a Dubai arena summit and, from 2026, an annual membership (Megacampus People). Two sellers: OOO Megacampus in Moscow (platform access for Russian-speaking buyers) and MEGACAMPUS EVENTS L.L.C in Dubai (international buyers). Dubai summits took place on 2–3 Dec 2024 and 18–22 Nov 2026.",
+   "uk": "Бренд бізнес-самітів, клубів і освітньої платформи, яким керує Григорій Аветов. З 2019 року він п’ять разів змінював, що саме продає: підписка на курси, платформа для авторів, московські саміти й клуби, дубайський арена-саміт і, з 2026, річне членство (Megacampus People). Два продавці: ТОВ «Мегакампус» у Москві (доступ до платформи для російськомовних покупців) і MEGACAMPUS EVENTS L.L.C у Дубаї (міжнародні покупці). Саміти в Дубаї відбулися 2–3 груд. 2024 і 18–22 лист. 2026."
   },
   "money": {
-   "en": "Tickets from $100 to $15,000 (Platinum $11,000 on the 2027 presale), Russian platform-access contracts, club memberships (Masshtab, 2023) and sponsors and partners. Filed accounts of the Moscow company, 2025: revenue RUB 54.6M, net loss RUB 40.3M. The founder reports a loss of about $500,000 on Dubai 2026. Our estimate of Dubai 2026 ticket revenue is $2.4–3.9M.",
-   "uk": "Квитки від $100 до $15 000 (Platinum $11 000 у пресейлі 2027), російські договори доступу до платформи, членство в клубах («Масштаб», 2023) та спонсори й партнери. Подана звітність московської компанії за 2025: виручка 54,6 млн руб., чистий збиток 40,3 млн руб. Засновник повідомляє про збиток близько $500 000 на Dubai 2026. Наша оцінка доходу від квитків Dubai 2026 — $2,4–3,9 млн."
+   "en": "Annual membership packages $100 / $250 / $1,100 / $11,000 (2027 presale; the 2026 top tier was $15,000 and the 2024 dinner tier $20,000), Russian platform-access contracts, earlier club fees (Masshtab, 2023), sponsors and partners. Filed accounts of the Moscow company, 2025: revenue RUB 54.6M, net loss RUB 40.3M. The founder reports a loss of about $500,000 on Dubai 2026. Our estimate of Dubai 2026 ticket revenue is $2.4–3.9M.",
+   "uk": "Пакети річного членства $100 / $250 / $1 100 / $11 000 (пресейл 2027; верхній рівень 2026 коштував $15 000, вечеря 2024 — $20 000), російські договори доступу до платформи, клубні внески (Масштаб, 2023), спонсори й партнери. Подана звітність московської компанії за 2025: виручка 54,6 млн руб., чистий збиток 40,3 млн руб. Засновник повідомляє про збиток близько $500 000 на Dubai 2026. Наша оцінка доходу від квитків Dubai 2026 — $2,4–3,9 млн."
   },
   "core": {
    "en": "Product line named by the founder: Megacampus People (business community), Megacampus Summit and Megacampus AI (“corporate intelligence infrastructure”). No mission statement found. The founder calls it “the anti-university” (2021) and “the only company in the world” that entertains people through lectures (2025). Stated aims: a 2027 summit, a technology company, a book, talks about India and New York.",
@@ -3958,6 +4012,36 @@ const REVIEWS=[{
   },
   {
    "l": {
+    "en": "Official site",
+    "uk": "Офіційний сайт"
+   },
+   "v": {
+    "en": "megacampussummit.ru carries the Russian offer of OOO Megacampus (edition 19 Jul 2024) and is the official site. megacampussummit.com, listed in the first report with different prices, could not be tied to the company.",
+    "uk": "megacampussummit.ru містить російську оферту ТОВ «Мегакампус» (редакція від 19 лип. 2024) і є офіційним сайтом. megacampussummit.com, указаний у першому звіті з іншими цінами, не вдалося пов’язати з компанією."
+   },
+   "tag": "reported",
+   "src": [
+    "S46",
+    "S67"
+   ]
+  },
+  {
+   "l": {
+    "en": "Older sites and channels, checked 10 Dec 2026",
+    "uk": "Старі сайти й канали, перевірено 10 груд. 2026"
+   },
+   "v": {
+    "en": "edu.megacampus.com returns a lapsed-subscription page; the bs-dubai.com forum page returns 404; the platform Telegram channel @MegacampusChannel (587 subscribers) has been inactive for 11 months.",
+    "uk": "edu.megacampus.com показує сторінку закінченої підписки; сторінка форуму на bs-dubai.com повертає 404; Telegram-канал платформи @MegacampusChannel (587 підписників) неактивний 11 місяців."
+   },
+   "tag": "reported",
+   "src": [
+    "S66",
+    "S52"
+   ]
+  },
+  {
+   "l": {
     "en": "Lead",
     "uk": "Керівник"
    },
@@ -3969,6 +4053,37 @@ const REVIEWS=[{
    "src": [
     "S2",
     "S11"
+   ]
+  },
+  {
+   "l": {
+    "en": "Lead, background",
+    "uk": "Керівник, біографія"
+   },
+   "v": {
+    "en": "Avetov says he joined Synergy at 17 as a teacher (c. 2003), moved to sales and became commercial director over about 300 sellers. He became rector of Synergy Business School in 2014 and was still described as rector and general director in January 2021. No dated report of his leaving was found.",
+    "uk": "Аветов каже, що прийшов у «Синергію» в 17 років викладачем (бл. 2003), перейшов у продажі й став комерційним директором над близько 300 продавцями. У 2014 став ректором Synergy Business School; у січні 2021 його ще називали ректором і генеральним директором. Датованого повідомлення про його вихід не знайдено."
+   },
+   "tag": "claimed",
+   "src": [
+    "S63",
+    "S60",
+    "S11"
+   ]
+  },
+  {
+   "l": {
+    "en": "Name and trademark",
+    "uk": "Назва й торгова марка"
+   },
+   "v": {
+    "en": "Vadim Lobov pitched a learning platform called Megacampus in Silicon Valley in 2006 (vc.ru). International registration 1103273 of the “MC 2.0 MEGACAMPUS” mark: 20 Sep 2011. Its US designation was filed 26 Feb 2020 and registered 12 Jan 2021 in the name of Moscow University for Industry and Finance (Synergy).",
+    "uk": "Вадим Лобов у 2006 році презентував у Силіконовій долині навчальну платформу під назвою Megacampus (vc.ru). Міжнародна реєстрація 1103273 знака «MC 2.0 MEGACAMPUS»: 20 вер. 2011. Американську ознаку подано 26 лют. 2020 і зареєстровано 12 січ. 2021 на ім’я Московського університету промисловості та фінансів («Синергія»)."
+   },
+   "tag": "reported",
+   "src": [
+    "S55",
+    "S56"
    ]
   },
   {
@@ -4008,15 +4123,16 @@ const REVIEWS=[{
     "uk": "Зовнішній інвестор"
    },
    "v": {
-    "en": "Rostelecom announced a 35% stake on 2–3 Aug 2023; the amount was not disclosed. Who held the 35% between May 2023 and April 2025 is not shown in free registry views.",
-    "uk": "Ростелеком оголосив про частку 35% 2–3 серп. 2023; суму не розкрито. Хто володів 35% між травнем 2023 і квітнем 2025, у відкритих реєстрових даних не видно."
+    "en": "Rostelecom announced a 35% stake on 2–3 Aug 2023 (its release says it “will receive” 35%); the amount was not disclosed. TAdviser lists Rostelecom as 35% owner. Who held the 35% between May 2023 and April 2025 is not shown in free registry views.",
+    "uk": "Ростелеком оголосив про частку 35% 2–3 серп. 2023 (у його релізі сказано, що він «отримає» 35%); суму не розкрито. TAdviser вказує Ростелеком як власника 35%. Хто володів 35% між травнем 2023 і квітнем 2025, у відкритих реєстрових даних не видно."
    },
    "tag": "reported",
    "src": [
     "S7",
     "S8",
     "S9",
-    "S10"
+    "S10",
+    "S53"
    ]
   },
   {
@@ -4055,15 +4171,16 @@ const REVIEWS=[{
     "uk": "Партнери з організації, Дубай"
    },
    "v": {
-    "en": "Synergy Business School Dubai (founders Gevorg and Gagik Muradyan; co-organiser 2024; sells seats on bs-dubai.com). Synergy Advisory (licence 916546; organiser of record for the March 2026 date, with Megacampus as its agent; co-founders Ilya Melnichuk and Walid AlNuseirat). Melnichuk says he led strategy, government relations and delivery of Dubai 2024.",
-    "uk": "Synergy Business School Dubai (засновники Геворг і Гагік Мурадяни; співорганізатор 2024; продає місця на bs-dubai.com). Synergy Advisory (ліцензія 916546; офіційний організатор дати березня 2026, Megacampus — її агент; співзасновники Ілля Мельничук і Валід АльНусейрат). Мельничук каже, що керував стратегією, роботою з органами влади та організацією Dubai 2024."
+    "en": "Synergy Business School Dubai (founders Gevorg and Gagik Muradyan; co-organiser 2024; sells seats on bs-dubai.com). Synergy Advisory (licence 916546, The One Tower, Barsha Heights; organiser of record for Dubai 2024, per the Russian offer of 19 Jul 2024, and for the March 2026 date, with Megacampus as its agent; co-founders Ilya Melnichuk and Walid AlNuseirat). Melnichuk says he led strategy, government relations and delivery of Dubai 2024.",
+    "uk": "Synergy Business School Dubai (засновники Геворг і Гагік Мурадяни; співорганізатор 2024; продає місця на bs-dubai.com). Synergy Advisory (ліцензія 916546, The One Tower, Barsha Heights; офіційний організатор Dubai 2024 за російською офертою від 19 лип. 2024 і дати березня 2026, Megacampus — її агент; співзасновники Ілля Мельничук і Валід АльНусейрат). Мельничук каже, що керував стратегією, роботою з органами влади та організацією Dubai 2024."
    },
-   "tag": "claimed",
+   "tag": "reported",
    "src": [
     "S12",
     "S22",
     "S24",
-    "S25"
+    "S25",
+    "S46"
    ]
   },
   {
@@ -4099,15 +4216,18 @@ const REVIEWS=[{
  "offer": {
   "audience": {
    "t": {
-    "en": "Business owners, managers and professionals. Russian-speaking buyers contract with the Moscow company under a platform-access offer; international buyers use the English offer, bs-dubai.com or Platinumlist (AED). In 2024 buyers came from 70 countries with North America at 12% of the audience, per the founder. Posts after Dubai 2026 come from Azerbaijani bank and HR staff, Indian event founders and Dubai real-estate firms.",
-    "uk": "Власники бізнесу, менеджери та фахівці. Російськомовні покупці укладають договір із московською компанією за офертою на доступ до платформи; міжнародні покупці користуються англомовною офертою, bs-dubai.com або Platinumlist (AED). У 2024 покупці були з 70 країн, Північна Америка — 12% аудиторії, за словами засновника. Дописи після Dubai 2026 пишуть працівники азербайджанських банків і HR, індійські засновники подій та дубайські фірми нерухомості."
+    "en": "Business owners, managers and professionals; the 2026–27 membership names entrepreneurs, marketing and HR directors and founders with $5M+ capital. Russian-speaking buyers contract with the Moscow company under a platform-access offer; international buyers use the English offer, bs-dubai.com or Platinumlist (AED). Avetov says 70% of the 2024 audience was not Russian-speaking and that buyers came from 70 countries (North America 12%); for 2026 he cites 102 countries. Posts after Dubai 2026 come from Azerbaijani bank and HR staff, Indian event founders and Dubai real-estate firms.",
+    "uk": "Власники бізнесу, менеджери та фахівці; членство 2026–27 називає підприємців, директорів з маркетингу та HR і засновників із капіталом від $5 млн. Російськомовні покупці укладають договір із московською компанією за офертою на доступ до платформи; міжнародні покупці користуються англомовною офертою, bs-dubai.com або Platinumlist (AED). Аветов каже, що 70% аудиторії 2024 не були російськомовними, а покупці були з 70 країн (Північна Америка 12%); для 2026 називає 102 країни. Дописи після Dubai 2026 пишуть працівники азербайджанських банків і HR, індійські засновники подій та дубайські фірми нерухомості."
    },
    "tag": "claimed",
    "src": [
     "S12",
     "S15",
     "S34",
-    "S3"
+    "S3",
+    "S39",
+    "S40",
+    "S30"
    ]
   },
   "head": [
@@ -4143,8 +4263,8 @@ const REVIEWS=[{
      "uk": "Megacampus 2027, Standard"
     },
     {
-     "en": "Summit ticket (presale)",
-     "uk": "Квиток на саміт (пресейл)"
+     "en": "Membership package (2027 presale)",
+     "uk": "Пакет членства (пресейл 2027)"
     },
     {
      "en": "Anyone",
@@ -4170,8 +4290,8 @@ const REVIEWS=[{
      "uk": "Megacampus 2027, Business"
     },
     {
-     "en": "Summit ticket (presale)",
-     "uk": "Квиток на саміт (пресейл)"
+     "en": "Membership package (2027 presale)",
+     "uk": "Пакет членства (пресейл 2027)"
     },
     {
      "en": "Anyone",
@@ -4197,8 +4317,8 @@ const REVIEWS=[{
      "uk": "Megacampus 2027, VIP"
     },
     {
-     "en": "Summit ticket (presale)",
-     "uk": "Квиток на саміт (пресейл)"
+     "en": "Membership package (2027 presale)",
+     "uk": "Пакет членства (пресейл 2027)"
     },
     {
      "en": "Anyone",
@@ -4224,8 +4344,8 @@ const REVIEWS=[{
      "uk": "Megacampus 2027, Platinum"
     },
     {
-     "en": "Summit ticket (presale)",
-     "uk": "Квиток на саміт (пресейл)"
+     "en": "Membership package (2027 presale)",
+     "uk": "Пакет членства (пресейл 2027)"
     },
     {
      "en": "Anyone",
@@ -4238,6 +4358,195 @@ const REVIEWS=[{
     {
      "en": "Platinum seat, 5-day founders' camp, gala dinner with speakers, photo session, breakfasts and masterminds, campuses, brand PR on Megacampus channels",
      "uk": "Місце Platinum, 5-денний табір засновників, гала-вечеря зі спікерами, фотосесія, сніданки й мастермайнди, кампуси, PR бренду на каналах Megacampus"
+    },
+    {
+     "tag": "reported",
+     "en": "S12",
+     "uk": "S12"
+    }
+   ],
+   [
+    {
+     "en": "People Plus",
+     "uk": "People Plus"
+    },
+    {
+     "en": "Add-on",
+     "uk": "Додаток"
+    },
+    {
+     "en": "Existing members",
+     "uk": "Чинні учасники"
+    },
+    {
+     "en": "Not found",
+     "uk": "Не знайдено"
+    },
+    {
+     "en": "One extra in-person privilege on top of an active package; cannot be bought alone",
+     "uk": "Одна додаткова очна «привілея» поверх чинного пакета; окремо не купується"
+    },
+    {
+     "tag": "reported",
+     "en": "S39",
+     "uk": "S39"
+    }
+   ],
+   [
+    {
+     "en": "Platinum Camp",
+     "uk": "Platinum Camp"
+    },
+    {
+     "en": "Five-day founders' programme",
+     "uk": "П’ятиденна програма для засновників"
+    },
+    {
+     "en": "Founders with $5M+ capital; 100 places; “20% with $100M+” (claimed)",
+     "uk": "Засновники з капіталом від $5 млн; 100 місць; «20% з $100 млн+» (заява)"
+    },
+    {
+     "en": "From $15,000 (2026); $11,000 (2027 presale)",
+     "uk": "Від $15 000 (2026); $11 000 (пресейл 2027)"
+    },
+    {
+     "en": "2026: 18–22 Nov, Mandarin Oriental Downtown; campuses, desert pre-party, breakfasts with speakers, gala dinner seated with speakers, case reviews with Avetov, business missions; hotel paid separately",
+     "uk": "2026: 18–22 лист., Mandarin Oriental Downtown; кампуси, pre-party в пустелі, сніданки зі спікерами, гала-вечеря за одним столом зі спікерами, розбори кейсів з Аветовим, бізнес-місії; готель оплачується окремо"
+    },
+    {
+     "tag": "reported",
+     "en": "S40",
+     "uk": "S40"
+    }
+   ],
+   [
+    {
+     "en": "Industry campuses: Marketing, HR, Founders, Community",
+     "uk": "Галузеві кампуси: Marketing, HR, Founders, Community"
+    },
+    {
+     "en": "Half-day sessions before the arena days",
+     "uk": "Напівденні сесії перед арена-днями"
+    },
+    {
+     "en": "Marketing directors, HR leaders, company founders",
+     "uk": "Директори з маркетингу, HR-лідери, засновники компаній"
+    },
+    {
+     "en": "Included from VIP up",
+     "uk": "Входять від VIP"
+    },
+    {
+     "en": "100 seats each; 2026 held at Dubai South",
+     "uk": "По 100 місць; у 2026 — у Dubai South"
+    },
+    {
+     "tag": "reported",
+     "en": "S14 S40",
+     "uk": "S14 S40"
+    }
+   ],
+   [
+    {
+     "en": "Megacampus Platinum Team",
+     "uk": "Megacampus Platinum Team"
+    },
+    {
+     "en": "Club of up to 50 residents",
+     "uk": "Клуб до 50 резидентів"
+    },
+    {
+     "en": "Platinum-level founders",
+     "uk": "Засновники рівня Platinum"
+    },
+    {
+     "en": "Not found",
+     "uk": "Не знайдено"
+    },
+    {
+     "en": "Private meetings, for example 17–18 Dec in Dubai and Sharjah",
+     "uk": "Закриті зустрічі, наприклад 17–18 груд. у Дубаї та Шарджі"
+    },
+    {
+     "tag": "claimed",
+     "en": "S67",
+     "uk": "S67"
+    }
+   ],
+   [
+    {
+     "en": "Business missions",
+     "uk": "Бізнес-місії"
+    },
+    {
+     "en": "Visits during the camp",
+     "uk": "Візити під час табору"
+    },
+    {
+     "en": "Platinum participants, founders entering new markets",
+     "uk": "Учасники Platinum, засновники, що виходять на нові ринки"
+    },
+    {
+     "en": "Included in Platinum",
+     "uk": "Входять у Platinum"
+    },
+    {
+     "en": "Visits to Dubai DET and Emirates during the camp; a separate Armenia mission (offer of 26 Mar 2026)",
+     "uk": "Візити до Dubai DET і Emirates під час табору; окрема місія у Вірменію (оферта від 26 бер. 2026)"
+    },
+    {
+     "tag": "reported",
+     "en": "S40 S67",
+     "uk": "S40 S67"
+    }
+   ],
+   [
+    {
+     "en": "Megacampus app",
+     "uk": "Застосунок Megacampus"
+    },
+    {
+     "en": "App",
+     "uk": "Застосунок"
+    },
+    {
+     "en": "All members",
+     "uk": "Усі учасники"
+    },
+    {
+     "en": "Included",
+     "uk": "Входить"
+    },
+    {
+     "en": "Chats by tier with automatic translation, participant search, livestream",
+     "uk": "Чати за рівнями з автоматичним перекладом, пошук учасників, трансляція"
+    },
+    {
+     "tag": "reported",
+     "en": "S39",
+     "uk": "S39"
+    }
+   ],
+   [
+    {
+     "en": "Partner media for members",
+     "uk": "Партнерські медіа для учасників"
+    },
+    {
+     "en": "Perk",
+     "uk": "Перк"
+    },
+    {
+     "en": "Platinum participants",
+     "uk": "Учасники Platinum"
+    },
+    {
+     "en": "Included in Platinum",
+     "uk": "Входить у Platinum"
+    },
+    {
+     "en": "Brand PR on Megacampus channels",
+     "uk": "PR бренду на каналах Megacampus"
     },
     {
      "tag": "reported",
@@ -4382,33 +4691,6 @@ const REVIEWS=[{
    ],
    [
     {
-     "en": "Megacampus Evolution",
-     "uk": "Megacampus Evolution"
-    },
-    {
-     "en": "Subscription",
-     "uk": "Підписка"
-    },
-    {
-     "en": "Buyers of VIP and Platinum, March 2026",
-     "uk": "Покупці VIP і Platinum, березень 2026"
-    },
-    {
-     "en": "Included in the ticket until 7 Mar 2026",
-     "uk": "Входила у квиток до 7 бер. 2026"
-    },
-    {
-     "en": "Not described. The linked entity OOO “Evolution” has no details found.",
-     "uk": "Не описано. Дані про пов’язану ТОВ «Еволюшен» не знайдено."
-    },
-    {
-     "tag": "reported",
-     "en": "S34",
-     "uk": "S34"
-    }
-   ],
-   [
-    {
      "en": "Corporate ticket discounts",
      "uk": "Корпоративні знижки на квитки"
     },
@@ -4463,29 +4745,29 @@ const REVIEWS=[{
    ],
    [
     {
-     "en": "Sponsorship packages",
-     "uk": "Спонсорські пакети"
+     "en": "Referral, agent and sponsor programmes",
+     "uk": "Реферальна, агентська та спонсорська програми"
     },
     {
-     "en": "Sponsorship / partnership",
-     "uk": "Спонсорство / партнерство"
+     "en": "Distribution and sponsorship",
+     "uk": "Дистрибуція й спонсорство"
     },
     {
-     "en": "Partners and brands",
-     "uk": "Партнери й бренди"
+     "en": "Partners, bloggers (“1,000 bloggers and 300 journalists” claimed), agents, info-partners, sponsors (general partner, VIP partner)",
+     "uk": "Партнери, блогери («1 000 блогерів і 300 журналістів» — заява), агенти, інфопартнери, спонсори (генеральний партнер, VIP-партнер)"
     },
     {
      "en": "Not published",
      "uk": "Не опубліковано"
     },
     {
-     "en": "Sales team shown by a job ad; paid posts marked “Реклама” appear in the founder's Telegram channel",
-     "uk": "Команду продажів видно з вакансії; платні дописи з позначкою «Реклама» є в Telegram-каналі засновника"
+     "en": "Paid recommendations (“earn by recommending Megacampus”) and sponsor packages handled through partners@megacampus.com; paid posts marked “Реклама” appear in the founder's Telegram channel",
+     "uk": "Платні рекомендації («заробляй, рекомендуючи Megacampus») і спонсорські пакети через partners@megacampus.com; платні дописи з позначкою «Реклама» є в Telegram-каналі засновника"
     },
     {
-     "tag": "unknown",
-     "en": "S33 S13",
-     "uk": "S33 S13"
+     "tag": "reported",
+     "en": "S46 S39 S13",
+     "uk": "S46 S39 S13"
     }
    ]
   ],
@@ -4544,6 +4826,795 @@ const REVIEWS=[{
      "S7",
      "S8"
     ]
+   }
+  ],
+  "extra": [
+   {
+    "h": {
+     "en": "How the 2026–27 membership is built",
+     "uk": "Як побудовано членство 2026–27"
+    },
+    "head": [
+     {
+      "en": "Part",
+      "uk": "Складник"
+     },
+     {
+      "en": "What it is",
+      "uk": "Що це"
+     },
+     {
+      "en": "Share of the price when refunding",
+      "uk": "Частка ціни при поверненні"
+     },
+     {
+      "en": "Evidence",
+      "uk": "Докази"
+     }
+    ],
+    "rows": [
+     [
+      {
+       "en": "“Golden Collection” video library",
+       "uk": "Відеобібліотека «Golden Collection»"
+      },
+      {
+       "en": "Recorded lectures",
+       "uk": "Записані лекції"
+      },
+      {
+       "en": "49%; non-refundable once opened",
+       "uk": "49%; не повертається після відкриття"
+      },
+      {
+       "tag": "reported",
+       "en": "S39",
+       "uk": "S39"
+      }
+     ],
+     [
+      {
+       "en": "10 online sessions",
+       "uk": "10 онлайн-сесій"
+      },
+      {
+       "en": "Live sessions",
+       "uk": "Живі сесії"
+      },
+      {
+       "en": "$5 per session, up to $50",
+       "uk": "$5 за сесію, до $50"
+      },
+      {
+       "tag": "reported",
+       "en": "S39",
+       "uk": "S39"
+      }
+     ],
+     [
+      {
+       "en": "Chat access",
+       "uk": "Доступ до чату"
+      },
+      {
+       "en": "Chat in the app, by tier",
+       "uk": "Чат у застосунку за рівнями"
+      },
+      {
+       "en": "8% Standard, 12% Business, 13% VIP, 6% Platinum",
+       "uk": "8% Standard, 12% Business, 13% VIP, 6% Platinum"
+      },
+      {
+       "tag": "reported",
+       "en": "S39",
+       "uk": "S39"
+      }
+     ],
+     [
+      {
+       "en": "“In-Person Privilege”",
+       "uk": "«In-Person Privilege»"
+      },
+      {
+       "en": "A seat at one community event",
+       "uk": "Місце на одному заході спільноти"
+      },
+      {
+       "en": "The remainder",
+       "uk": "Решта"
+      },
+      {
+       "tag": "reported",
+       "en": "S39",
+       "uk": "S39"
+      }
+     ]
+    ],
+    "foot": {
+     "en": "The offer states that the in-person part is not a ticket and that the summit may be run by a third party; a change of date, venue or speakers is not non-performance. People Plus sells one extra in-person privilege on top of an active package. Offers: People offer of 1 Sep 2026; 2027 renewal page.",
+     "uk": "В оферті сказано, що очна частина не є квитком і що саміт може проводити третя сторона; зміна дати, місця чи спікерів не є невиконанням. People Plus продає одну додаткову очну привілею поверх чинного пакета. Оферти: People від 1 вер. 2026; сторінка продовження на 2027."
+    }
+   },
+   {
+    "h": {
+     "en": "Earlier products and formats, 2019–2025",
+     "uk": "Попередні продукти та формати, 2019–2025"
+    },
+    "head": [
+     {
+      "en": "Product",
+      "uk": "Продукт"
+     },
+     {
+      "en": "Years",
+      "uk": "Роки"
+     },
+     {
+      "en": "What it was",
+      "uk": "Що це було"
+     },
+     {
+      "en": "Who it targeted",
+      "uk": "Для кого"
+     },
+     {
+      "en": "Evidence",
+      "uk": "Докази"
+     }
+    ],
+    "rows": [
+     [
+      {
+       "en": "Megacampus Evolution",
+       "uk": "Megacampus Evolution"
+      },
+      {
+       "en": "2025 – Mar 2026",
+       "uk": "2025 – бер. 2026"
+      },
+      {
+       "en": "Online community subscription bundled into Dubai 2026 tickets with named star courses (Seisembayev, John Gray, Adizes, Khabib Nurmagomedov, Brian Tracy)",
+       "uk": "Підписка на онлайн-спільноту в квитках Dubai 2026 з іменними курсами зірок (Сейсембаєв, Джон Грей, Адізес, Хабіб Нурмагомедов, Браян Трейсі)"
+      },
+      {
+       "en": "Ticket buyers",
+       "uk": "Покупці квитків"
+      },
+      {
+       "tag": "reported",
+       "en": "S46",
+       "uk": "S46"
+      }
+     ],
+     [
+      {
+       "en": "“Another Level + Megacampus Forum”",
+       "uk": "«Another Level + Megacampus Forum»"
+      },
+      {
+       "en": "28 Oct 2023, Dubai",
+       "uk": "28 жовт. 2023, Дубай"
+      },
+      {
+       "en": "Infobusiness conference “all about launches, traffic, sales”; 300 tickets; speakers included Ksenia Sobchak and Petr Osipov",
+       "uk": "Конференція з інфобізнесу «усе про запуски, трафік, продажі»; 300 квитків; серед спікерів Ксенія Собчак і Петро Осипов"
+      },
+      {
+       "en": "Online-school producers, bloggers, digital marketers",
+       "uk": "Продюсери онлайн-шкіл, блогери, діджитал-маркетологи"
+      },
+      {
+       "tag": "reported",
+       "en": "S49",
+       "uk": "S49"
+      }
+     ],
+     [
+      {
+       "en": "Fame club",
+       "uk": "Fame club"
+      },
+      {
+       "en": "2023",
+       "uk": "2023"
+      },
+      {
+       "en": "Premium club claiming “x5 reach and followers in 6 months”",
+       "uk": "Преміум-клуб із заявою «x5 охоплень і підписників за 6 місяців»"
+      },
+      {
+       "en": "Infobusiness owners",
+       "uk": "Власники інфобізнесу"
+      },
+      {
+       "tag": "claimed",
+       "en": "S38",
+       "uk": "S38"
+      }
+     ],
+     [
+      {
+       "en": "Masshtab business club",
+       "uk": "Бізнес-клуб «Масштаб»"
+      },
+      {
+       "en": "Mar 2023 –",
+       "uk": "бер. 2023 –"
+      },
+      {
+       "en": "Accelerator club: groups of about 10, monthly case reviews by mentors (Hartmann, Mann, Tsypkin, Sobchak, Dashkiev and others), quarterly summits; maximum 100 residents",
+       "uk": "Клуб-акселератор: групи по ~10, щомісячні розбори кейсів менторами (Гартманн, Манн, Ципкін, Собчак, Дашкієв та ін.), квартальні саміти; максимум 100 резидентів"
+      },
+      {
+       "en": "Entrepreneurs, top managers, experts",
+       "uk": "Підприємці, топменеджери, експерти"
+      },
+      {
+       "tag": "reported",
+       "en": "S28 S64",
+       "uk": "S28 S64"
+      }
+     ],
+     [
+      {
+       "en": "Megacampus Summit Moscow",
+       "uk": "Megacampus Summit Москва"
+      },
+      {
+       "en": "29–30 Mar, 27 Jun and Sep 2023",
+       "uk": "29–30 бер., 27 черв. і вер. 2023"
+      },
+      {
+       "en": "One- or two-day conferences at VK Stadium with 10+ Russian-speaking speakers; 1,000+ in person (claimed)",
+       "uk": "Одно- чи дводенні конференції на VK Stadium з 10+ російськомовними спікерами; 1 000+ очно (заява)"
+      },
+      {
+       "en": "Entrepreneurs, top managers, online-school owners, experts",
+       "uk": "Підприємці, топменеджери, власники онлайн-шкіл, експерти"
+      },
+      {
+       "tag": "reported",
+       "en": "S50 S51",
+       "uk": "S50 S51"
+      }
+     ],
+     [
+      {
+       "en": "Creator platform (course builder)",
+       "uk": "Платформа для авторів (конструктор курсів)"
+      },
+      {
+       "en": "2022–2023",
+       "uk": "2022–2023"
+      },
+      {
+       "en": "Tools to build courses “in 3 steps in 15 minutes”, verification of online schools, payments, analytics",
+       "uk": "Інструменти створення курсів «у 3 кроки за 15 хвилин», верифікація онлайн-шкіл, платежі, аналітика"
+      },
+      {
+       "en": "Experts and online schools",
+       "uk": "Експерти й онлайн-школи"
+      },
+      {
+       "tag": "reported",
+       "en": "S7 S65",
+       "uk": "S7 S65"
+      }
+     ],
+     [
+      {
+       "en": "MegaAvtor (МегаАвтор)",
+       "uk": "МегаАвтор"
+      },
+      {
+       "en": "2022",
+       "uk": "2022"
+      },
+      {
+       "en": "12-month programme by Avetov: 22 in-person modules, masterminds twice a month, 12 months of platform access, launches abroad (India, Brazil, Europe, US)",
+       "uk": "12-місячна програма Аветова: 22 очні модулі, мастермайнди двічі на місяць, 12 місяців доступу до платформи, запуски за кордоном (Індія, Бразилія, Європа, США)"
+      },
+      {
+       "en": "Experts monetising knowledge",
+       "uk": "Експерти, що монетизують знання"
+      },
+      {
+       "tag": "reported",
+       "en": "S66",
+       "uk": "S66"
+      }
+     ],
+     [
+      {
+       "en": "Education social network app",
+       "uk": "Застосунок освітньої соціальної мережі"
+      },
+      {
+       "en": "2021–2022",
+       "uk": "2021–2022"
+      },
+      {
+       "en": "iOS/Android app: micro-lessons styled as posts, audio rooms, ratings, quarterly hackathons; courses by subscription from Nov 2021",
+       "uk": "Застосунок iOS/Android: мікро-уроки у вигляді дописів, аудіокімнати, рейтинги, квартальні хакатони; курси за підпискою з лист. 2021"
+      },
+      {
+       "en": "Mass learners",
+       "uk": "Масові учні"
+      },
+      {
+       "tag": "reported",
+       "en": "S53 S54",
+       "uk": "S53 S54"
+      }
+     ],
+     [
+      {
+       "en": "Subscription online university",
+       "uk": "Онлайн-університет за підпискою"
+      },
+      {
+       "en": "2019–2021",
+       "uk": "2019–2021"
+      },
+      {
+       "en": "All-courses subscription; professions not taught by universities (for example game design); celebrity authors (Khabib Nurmagomedov, Andrey Kurpatov, Igor Mann)",
+       "uk": "Підписка на всі курси; професії, яких не вчать в університетах (наприклад, геймдизайн); автори-знаменитості (Хабіб Нурмагомедов, Андрій Курпатов, Ігор Манн)"
+      },
+      {
+       "en": "Learners worldwide on low incomes (stated)",
+       "uk": "Учні з усього світу з низькими доходами (за заявою)"
+      },
+      {
+       "tag": "claimed",
+       "en": "S55 S11",
+       "uk": "S55 S11"
+      }
+     ]
+    ],
+    "foot": {
+     "en": "Current products are in the table above; Megacampus Platinum Team, Business missions and the app began in 2026.",
+     "uk": "Поточні продукти — у таблиці вище; Megacampus Platinum Team, бізнес-місії та застосунок з’явилися у 2026."
+    }
+   },
+   {
+    "h": {
+     "en": "Price history across editions",
+     "uk": "Історія цін за виданнями"
+    },
+    "head": [
+     {
+      "en": "Seen",
+      "uk": "Дата"
+     },
+     {
+      "en": "Product, edition",
+      "uk": "Продукт, видання"
+     },
+     {
+      "en": "Light / Online",
+      "uk": "Light / Online"
+     },
+     {
+      "en": "Standard",
+      "uk": "Standard"
+     },
+     {
+      "en": "Business",
+      "uk": "Business"
+     },
+     {
+      "en": "VIP",
+      "uk": "VIP"
+     },
+     {
+      "en": "Platinum / top",
+      "uk": "Platinum / верх"
+     },
+     {
+      "en": "Notes",
+      "uk": "Примітки"
+     },
+     {
+      "en": "Evidence",
+      "uk": "Докази"
+     }
+    ],
+    "rows": [
+     [
+      "Nov 2026",
+      {
+       "en": "Dubai 2027 renewal, 24-hour offer",
+       "uk": "Dubai 2027, продовження, пропозиція на 24 год"
+      },
+      "—",
+      "$100 ($150)",
+      "$250 ($350)",
+      "$1,100 ($1,600)",
+      "$11,000 ($15,000)",
+      {
+       "en": "Offer edition 21 Nov 2026; includes 2026 recordings, 10 live sessions, library; struck-through prices in brackets",
+       "uk": "Редакція від 21 лист. 2026; включає записи 2026, 10 живих сесій, бібліотеку; перекреслені ціни в дужках"
+      },
+      {
+       "tag": "reported",
+       "en": "S39",
+       "uk": "S39"
+      }
+     ],
+     [
+      "Dec 2026",
+      {
+       "en": "Dubai 2027 presale",
+       "uk": "Dubai 2027, пресейл"
+      },
+      "—",
+      "$100",
+      "$250",
+      "$1,100",
+      "$11,000",
+      {
+       "en": "Groups: 10+ −10%, 20+ −20%, 30+ −30%",
+       "uk": "Групи: 10+ −10%, 20+ −20%, 30+ −30%"
+      },
+      {
+       "tag": "reported",
+       "en": "S12",
+       "uk": "S12"
+      }
+     ],
+     [
+      "Nov 2026",
+      {
+       "en": "Megacampus People / Dubai 2026",
+       "uk": "Megacampus People / Dubai 2026"
+      },
+      "—",
+      {
+       "en": "$150 (RUB 11,000)",
+       "uk": "$150 (11 000 руб.)"
+      },
+      {
+       "en": "not found",
+       "uk": "не знайдено"
+      },
+      {
+       "en": "$1,100 paid by an attendee",
+       "uk": "$1 100 заплатив учасник"
+      },
+      {
+       "en": "$15,000, ~100 sold",
+       "uk": "$15 000, ~100 продано"
+      },
+      {
+       "en": "Platinum Camp “from $15,000”",
+       "uk": "Platinum Camp «від $15 000»"
+      },
+      {
+       "tag": "claimed",
+       "en": "S13 S67",
+       "uk": "S13 S67"
+      }
+     ],
+     [
+      "Nov 2025",
+      {
+       "en": "Dubai Mar 2026, press release",
+       "uk": "Dubai бер. 2026, пресреліз"
+      },
+      "$55",
+      "$120",
+      "—",
+      "$1,600",
+      "$15,000",
+      {
+       "en": "Prices rose on the 1st and 15th of each month",
+       "uk": "Ціни зростали 1-го й 15-го числа щомісяця"
+      },
+      {
+       "tag": "claimed",
+       "en": "S67",
+       "uk": "S67"
+      }
+     ],
+     [
+      {
+       "en": "to 30 Sep 2025",
+       "uk": "до 30 вер. 2025"
+      },
+      {
+       "en": "Dubai Mar 2026, USD site",
+       "uk": "Dubai бер. 2026, сайт у USD"
+      },
+      "$45",
+      "$100",
+      "$150",
+      "$1,400",
+      {
+       "en": "$10,000 (“48 seats left”)",
+       "uk": "$10 000 («залишилося 48 місць»)"
+      },
+      {
+       "en": "Groups: 5+ −10% up to 50+ −25%",
+       "uk": "Групи: 5+ −10% до 50+ −25%"
+      },
+      {
+       "tag": "reported",
+       "en": "S67",
+       "uk": "S67"
+      }
+     ],
+     [
+      {
+       "en": "to 30 Jun 2025",
+       "uk": "до 30 черв. 2025"
+      },
+      {
+       "en": "Dubai Mar 2026, rouble site",
+       "uk": "Dubai бер. 2026, рублевий сайт"
+      },
+      {
+       "en": "RUB 2,600 (5,100)",
+       "uk": "2 600 руб. (5 100)"
+      },
+      {
+       "en": "RUB 5,100 (10,200)",
+       "uk": "5 100 руб. (10 200)"
+      },
+      {
+       "en": "RUB 6,400 (15,300)",
+       "uk": "6 400 руб. (15 300)"
+      },
+      {
+       "en": "RUB 64,000 (153,000)",
+       "uk": "64 000 руб. (153 000)"
+      },
+      "RUB 1,700,000",
+      {
+       "en": "Each tier included the Evolution community to 7 Mar 2026 and 1–5 star courses; 20% VAT included; group discounts exclude Platinum",
+       "uk": "Кожен рівень включав спільноту Evolution до 7 бер. 2026 і 1–5 курсів зірок; ПДВ 20% включено; групові знижки не діють на Platinum"
+      },
+      {
+       "tag": "reported",
+       "en": "S46",
+       "uk": "S46"
+      }
+     ],
+     [
+      {
+       "en": "mid-2025",
+       "uk": "сер. 2025"
+      },
+      {
+       "en": "Dubai Mar 2026, rouble presale “2 for 1”",
+       "uk": "Dubai бер. 2026, рублевий пресейл «2 за 1»"
+      },
+      "RUB 5,100",
+      "RUB 11,100",
+      "RUB 17,000",
+      "RUB 204,000",
+      "RUB 1,700,000",
+      {
+       "en": "“Two tickets for one until speakers are announced”; offer edition 16 Jun 2025",
+       "uk": "«Два квитки за ціною одного до оголошення спікерів»; редакція оферти від 16 черв. 2025"
+      },
+      {
+       "tag": "reported",
+       "en": "S42",
+       "uk": "S42"
+      }
+     ],
+     [
+      "Nov 2024",
+      {
+       "en": "Dubai 2024",
+       "uk": "Dubai 2024"
+      },
+      "—",
+      "—",
+      "—",
+      {
+       "en": "$1,500 (“almost sold out”)",
+       "uk": "$1 500 («майже розпродано»)"
+      },
+      {
+       "en": "$20,000 dinner tier, 55 seats, sold out",
+       "uk": "$20 000 вечеря, 55 місць, розпродано"
+      },
+      {
+       "en": "No online broadcast",
+       "uk": "Без онлайн-трансляції"
+      },
+      {
+       "tag": "claimed",
+       "en": "S43",
+       "uk": "S43"
+      }
+     ],
+     [
+      "Oct 2024",
+      {
+       "en": "Dubai 2024, press release",
+       "uk": "Dubai 2024, пресреліз"
+      },
+      "—",
+      "AED 1,280",
+      "AED 2,570",
+      "AED 5,900",
+      "AED 36,750",
+      {
+       "en": "Retail from AED 550",
+       "uk": "Роздріб від AED 550"
+      },
+      {
+       "tag": "claimed",
+       "en": "S67",
+       "uk": "S67"
+      }
+     ],
+     [
+      "Jun 2023",
+      {
+       "en": "Masshtab club",
+       "uk": "Клуб «Масштаб»"
+      },
+      "—",
+      "—",
+      "—",
+      "—",
+      {
+       "en": "RUB 350,000 / 3 months; RUB 1,200,000 / year",
+       "uk": "350 000 руб. / 3 міс.; 1 200 000 руб. / рік"
+      },
+      {
+       "en": "100% prepaid",
+       "uk": "100% передоплата"
+      },
+      {
+       "tag": "reported",
+       "en": "S28",
+       "uk": "S28"
+      }
+     ],
+     [
+      "Jun 2023",
+      {
+       "en": "Summit Moscow, 27 June",
+       "uk": "Саміт Москва, 27 черв."
+      },
+      "RUB 14,900",
+      {
+       "en": "RUB 15,900 (18,900)",
+       "uk": "15 900 руб. (18 900)"
+      },
+      {
+       "en": "RUB 20,900 (21,900)",
+       "uk": "20 900 руб. (21 900)"
+      },
+      {
+       "en": "RUB 46,900 (51,900)",
+       "uk": "46 900 руб. (51 900)"
+      },
+      {
+       "en": "RUB 300,000 “Masshtab” tier",
+       "uk": "300 000 руб., рівень «Масштаб»"
+      },
+      {
+       "en": "Sold by an investor-club partner (IP Lyubun)",
+       "uk": "Продавав партнер інвесторського клубу (ІП Любун)"
+      },
+      {
+       "tag": "reported",
+       "en": "S50",
+       "uk": "S50"
+      }
+     ],
+     [
+      "Mar 2023",
+      {
+       "en": "Summit Moscow, 29–30 March",
+       "uk": "Саміт Москва, 29–30 бер."
+      },
+      "RUB 14,990",
+      {
+       "en": "RUB 17,900 (22,900)",
+       "uk": "17 900 руб. (22 900)"
+      },
+      {
+       "en": "RUB 24,900 (30,900)",
+       "uk": "24 900 руб. (30 900)"
+      },
+      {
+       "en": "RUB 59,900 (65,900)",
+       "uk": "59 900 руб. (65 900)"
+      },
+      "—",
+      {
+       "en": "RUB 4,900 booking; included 1–12 months of platform access",
+       "uk": "Бронювання 4 900 руб.; включало 1–12 місяців доступу до платформи"
+      },
+      {
+       "tag": "reported",
+       "en": "S51",
+       "uk": "S51"
+      }
+     ],
+     [
+      "c. 2022",
+      {
+       "en": "Platform subscription",
+       "uk": "Підписка на платформу"
+      },
+      "—",
+      {
+       "en": "RUB 3,000 a month",
+       "uk": "3 000 руб. на місяць"
+      },
+      "—",
+      "—",
+      "—",
+      {
+       "en": "Auto-renewing, cancel any time",
+       "uk": "Автопродовження, скасування будь-коли"
+      },
+      {
+       "tag": "reported",
+       "en": "S65",
+       "uk": "S65"
+      }
+     ],
+     [
+      "Jan 2021",
+      {
+       "en": "Platform subscription",
+       "uk": "Підписка на платформу"
+      },
+      "—",
+      {
+       "en": "$30 a month, falling to $10 after a year",
+       "uk": "$30 на місяць, потім $10 через рік"
+      },
+      "—",
+      "—",
+      "—",
+      {
+       "en": "No tuition up front",
+       "uk": "Без попередньої оплати навчання"
+      },
+      {
+       "tag": "claimed",
+       "en": "S11",
+       "uk": "S11"
+      }
+     ],
+     [
+      "Jun 2020",
+      {
+       "en": "Online university",
+       "uk": "Онлайн-університет"
+      },
+      "—",
+      {
+       "en": "RUB 2,500 or $35 a month",
+       "uk": "2 500 руб. або $35 на місяць"
+      },
+      "—",
+      "—",
+      "—",
+      {
+       "en": "Before: $250–400 per course; 5-day free trial",
+       "uk": "Раніше: $250–400 за курс; 5 днів безкоштовно"
+      },
+      {
+       "tag": "claimed",
+       "en": "S55",
+       "uk": "S55"
+      }
+     ]
+    ],
+    "foot": {
+     "en": "Ratios, our estimate: Moscow Mar 2023 VIP RUB 59,900 ÷ Standard RUB 17,900 = 3.3×; Dubai 2027 Platinum $11,000 ÷ Standard $100 = 110×; rouble site to 30 Jun 2025 RUB 1,700,000 ÷ RUB 5,100 = 333×. Struck-through earlier prices are in brackets.",
+     "uk": "Співвідношення, наша оцінка: Москва, бер. 2023, VIP 59 900 руб. ÷ Standard 17 900 руб. = 3,3×; Dubai 2027 Platinum $11 000 ÷ Standard $100 = 110×; рублевий сайт до 30 черв. 2025: 1 700 000 руб. ÷ 5 100 руб. = 333×. Перекреслені попередні ціни — у дужках."
+    }
    }
   ]
  },
@@ -4707,6 +5778,29 @@ const REVIEWS=[{
      "tag": "reported",
      "en": "Filed accounts; coded 100% platform access. Conversion at RUB 80–90 per USD is ours.",
      "uk": "Подана звітність; код — 100% доступ до платформи. Конвертація за 80–90 руб./USD наша."
+    }
+   ],
+   [
+    {
+     "en": "Annual membership packages (2026 –)",
+     "uk": "Пакети річного членства (2026 –)"
+    },
+    {
+     "en": "$100 / $250 / $1,100 / $11,000 (2027 presale)",
+     "uk": "$100 / $250 / $1 100 / $11 000 (пресейл 2027)"
+    },
+    {
+     "en": "Not disclosed",
+     "uk": "Не розкрито"
+    },
+    {
+     "en": "Unknown",
+     "uk": "Невідомо"
+    },
+    {
+     "tag": "unknown",
+     "en": "Offer of 1 Sep 2026 and 2027 renewal page; volumes not found.",
+     "uk": "Оферта від 1 вер. 2026 і сторінка продовження на 2027; обсяг не знайдено."
     }
    ],
    [
@@ -5083,6 +6177,99 @@ const REVIEWS=[{
      "en": "The only documented outside investment is Rostelecom's 35% (price undisclosed). Aggregator figures are in the list of conflicts.",
      "uk": "Єдина задокументована зовнішня інвестиція — 35% Ростелекому (ціну не розкрито). Цифри агрегаторів — у списку розбіжностей."
     }
+   ],
+   [
+    {
+     "en": "Q1 2020 revenue, claimed",
+     "uk": "Виручка 1 кв. 2020, заява"
+    },
+    "$1.8M",
+    {
+     "tag": "claimed"
+    },
+    {
+     "en": "5 Jun 2020",
+     "uk": "5 черв. 2020"
+    },
+    {
+     "en": "Stated by Avetov on vc.ru for a US parent company; the Russian OOO filed no revenue for 2014–2020.",
+     "uk": "Заява Аветова на vc.ru щодо американської материнської компанії; російське ТОВ не подавало виручку за 2014–2020."
+    }
+   ],
+   [
+    {
+     "en": "Information-business market, stated",
+     "uk": "Ринок інфобізнесу, заява"
+    },
+    "RUB 120–123bn",
+    {
+     "tag": "claimed"
+    },
+    {
+     "en": "8 Dec 2023",
+     "uk": "8 груд. 2023"
+    },
+    {
+     "en": "Avetov at the founding congress of the Association of Information Business, which he heads.",
+     "uk": "Аветов на установчому з’їзді Асоціації інформаційного бізнесу, яку він очолює."
+    }
+   ],
+   [
+    {
+     "en": "Audience, Dubai 2024: not Russian-speaking",
+     "uk": "Аудиторія Dubai 2024: нерозмовляючі російською"
+    },
+    "70%",
+    {
+     "tag": "claimed"
+    },
+    {
+     "en": "Nov 2024",
+     "uk": "лист. 2024"
+    },
+    {
+     "en": "Avetov. Separately he gives buyers from 70 countries and North America 12%.",
+     "uk": "Аветов. Окремо він називає покупців із 70 країн і Північну Америку 12%."
+    }
+   ],
+   [
+    {
+     "en": "Countries, Dubai 2026",
+     "uk": "Країни, Dubai 2026"
+    },
+    "102",
+    {
+     "tag": "claimed"
+    },
+    {
+     "en": "2026",
+     "uk": "2026"
+    },
+    {
+     "en": "Entrepreneur Middle East, 23 Nov 2026.",
+     "uk": "Entrepreneur Middle East, 23 лист. 2026."
+    }
+   ],
+   [
+    {
+     "en": "X account @mc__summit",
+     "uk": "Акаунт X @mc__summit"
+    },
+    {
+     "en": "Most posts under 600 views",
+     "uk": "Більшість дописів до 600 переглядів"
+    },
+    {
+     "tag": "reported"
+    },
+    {
+     "en": "10 Dec 2026",
+     "uk": "10 груд. 2026"
+    },
+    {
+     "en": "Highest found: 6,852 views, a 2023 forum announcement.",
+     "uk": "Найбільше знайдено: 6 852 перегляди, анонс форуму 2023."
+    }
    ]
   ]
  },
@@ -5118,6 +6305,18 @@ const REVIEWS=[{
   {
    "en": "Funding claims: LinkedIn and Employbl list a “$10M seed”; Dealroom shows an enterprise value of $40–60M; CB Insights lists the stage as “Corporate Minority”. None cites a filing.",
    "uk": "Заяви про фінансування: LinkedIn і Employbl наводять «seed $10 млн»; Dealroom показує вартість компанії $40–60 млн; CB Insights вказує стадію «Corporate Minority». Жодна не посилається на документ."
+  },
+  {
+   "en": "Revenue in 2020: $1.8M claimed for Q1 2020 through a US parent company (vc.ru, 5 Jun 2020) against no revenue filed by the Russian OOO for 2014–2020.",
+   "uk": "Виручка 2020: заявлено $1,8 млн за 1 кв. 2020 через американську материнську компанію (vc.ru, 5 черв. 2020) проти відсутності виручки в поданій звітності російського ТОВ за 2014–2020."
+  },
+  {
+   "en": "VIP price in 2026: $1,100 (paid by an attendee, Nov 2026) against $1,600 (Nov 2025 press release and the struck-through price in the 21 Nov 2026 renewal offer). The prices are from different dates.",
+   "uk": "Ціна VIP у 2026: $1 100 (заплатив учасник, лист. 2026) проти $1 600 (пресреліз лист. 2025 і перекреслена ціна в пропозиції продовження від 21 лист. 2026). Ціни з різних дат."
+  },
+  {
+   "en": "Sites: megacampussummit.ru carries the offer of OOO Megacampus; megacampussummit.com, listed in the first report with different prices, could not be tied to the company.",
+   "uk": "Сайти: megacampussummit.ru містить оферту ТОВ «Мегакампус»; megacampussummit.com, указаний у першому звіті з іншими цінами, не вдалося пов’язати з компанією."
   }
  ],
  "core": {
@@ -5203,8 +6402,8 @@ const REVIEWS=[{
  },
  "market": {
   "position": {
-   "en": "The founder calls Megacampus “the only company in the world” that tries to entertain people through lectures (2025 podcast). He frames the field as arena-scale lecture events and names his own benchmarks. Instagram @megacampus (11,751 followers) is an unrelated school in Morocco, and Korean tutoring centres also use the name.",
-   "uk": "Засновник називає Megacampus «єдиною компанією у світі», яка намагається розважати людей лекціями (подкаст 2025). Він описує сферу як лекційні події масштабу арен і називає власні орієнтири. Instagram @megacampus (11 751 підписник) — це не пов’язана школа в Марокко, а корейські репетиторські центри теж використовують цю назву."
+   "en": "The founder calls Megacampus “the only company in the world” that tries to entertain people through lectures (2025 podcast). He frames the field as arena-scale lecture events and names his own benchmarks. Instagram @megacampus (11,751 followers) is an unrelated school in Morocco, and Korean tutoring centres also use the name. Beyond ticket resellers and look-alike domains listed in the first report, no independent event copying the format was found.",
+   "uk": "Засновник називає Megacampus «єдиною компанією у світі», яка намагається розважати людей лекціями (подкаст 2025). Він описує сферу як лекційні події масштабу арен і називає власні орієнтири. Instagram @megacampus (11 751 підписник) — це не пов’язана школа в Марокко, а корейські репетиторські центри теж використовують цю назву. Окрім перепродавців квитків і доменів-двійників, перелічених у першому звіті, незалежної події, що копіює формат, не знайдено."
   },
   "comps": [
    {
@@ -5224,8 +6423,8 @@ const REVIEWS=[{
    {
     "n": "Unnamed stadium-lecture teams in Helsinki and Lisbon",
     "note": {
-     "en": "The founder says only three teams worldwide fill stadiums with talks: his, one building Helsinki's business community, one in Lisbon. He does not name them.",
-     "uk": "Засновник каже, що лише три команди у світі заповнюють стадіони лекціями: його, одна, що будує бізнес-спільноту Гельсінкі, і одна в Лісабоні. Він їх не називає."
+     "en": "The founder says only three teams worldwide fill stadiums with talks: his, one building Helsinki's business community, one in Lisbon. He does not name them. Our estimate of the names: Nordic Business Forum or Slush, and Web Summit.",
+     "uk": "Засновник каже, що лише три команди у світі заповнюють стадіони лекціями: його, одна, що будує бізнес-спільноту Гельсінкі, і одна в Лісабоні. Він їх не називає. Наша оцінка назв: Nordic Business Forum або Slush і Web Summit."
     }
    },
    {
@@ -5284,6 +6483,10 @@ const REVIEWS=[{
   {
    "en": "An interview with revenue, team size or investor terms: none found. No Ukrainian-language coverage of Megacampus or Avetov was found.",
    "uk": "Інтерв’ю з виручкою, штатом чи умовами інвесторів не знайдено. Українськомовного висвітлення Megacampus або Аветова не знайдено."
+  },
+  {
+   "en": "A dated report of Avetov leaving Synergy Business School: none found (in January 2021 he was still described as its rector and general director).",
+   "uk": "Датоване повідомлення про вихід Аветова з Synergy Business School: не знайдено (у січні 2021 його ще називали ректором і генеральним директором)."
   }
  ],
  "appendix": [
@@ -5626,6 +6829,32 @@ const REVIEWS=[{
      {
       "tag": "reported"
      }
+    ],
+    [
+     {
+      "en": "Audience",
+      "uk": "Аудиторія"
+     },
+     {
+      "en": "Entrepreneur Middle East cites participants from 102 countries",
+      "uk": "Entrepreneur Middle East називає учасників зі 102 країн"
+     },
+     {
+      "tag": "claimed"
+     }
+    ],
+    [
+     {
+      "en": "Platinum Camp",
+      "uk": "Platinum Camp"
+     },
+     {
+      "en": "18–22 Nov, Mandarin Oriental Downtown; hotel paid separately",
+      "uk": "18–22 лист., Mandarin Oriental Downtown; готель оплачується окремо"
+     },
+     {
+      "tag": "reported"
+     }
     ]
    ]
   },
@@ -5700,6 +6929,32 @@ const REVIEWS=[{
      },
      {
       "tag": "claimed"
+     }
+    ],
+    [
+     {
+      "en": "Tickets",
+      "uk": "Квитки"
+     },
+     {
+      "en": "Platinum dinner at $20,000 sold out in Nov 2024; VIP at $1,500 “almost sold out”; no online broadcast",
+      "uk": "Вечеря Platinum за $20 000 розпродана в лист. 2024; VIP за $1 500 «майже розпродано»; без онлайн-трансляції"
+     },
+     {
+      "tag": "claimed"
+     }
+    ],
+    [
+     {
+      "en": "Organiser of record",
+      "uk": "Організатор за документами"
+     },
+     {
+      "en": "Synergy Advisory, per the Russian offer of 19 Jul 2024",
+      "uk": "Synergy Advisory за російською офертою від 19 лип. 2024"
+     },
+     {
+      "tag": "reported"
      }
     ]
    ]
@@ -5804,8 +7059,22 @@ const REVIEWS=[{
      {
       "tag": "reported"
      }
+    ],
+    [
+     "Valeria Muraveva",
+     {
+      "en": "Megacampus staff; posted the March 2026 postponement notice (LinkedIn)",
+      "uk": "Співробітниця Megacampus; опублікувала повідомлення про перенесення березня 2026 (LinkedIn)"
+     },
+     {
+      "tag": "reported"
+     }
     ]
-   ]
+   ],
+   "foot": {
+    "en": "Moscow sales team: the head of B2B sales role (Aug 2026) is based in Moscow, on-site, under a Russian employment contract. Headcount, finance lead and UAE payroll were not found.",
+    "uk": "Московська команда продажів: посада керівника B2B-продажів (серп. 2026) — у Москві, на місці, за російським трудовим договором. Штат, фінансового керівника й зарплатні дані в ОАЕ не знайдено."
+   }
   },
   {
    "title": {
@@ -6062,171 +7331,40 @@ const REVIEWS=[{
       "en": "Active from 2023",
       "uk": "Активний з 2023"
      }
-    ]
-   ]
-  },
-  {
-   "title": {
-    "en": "Timeline",
-    "uk": "Хронологія"
-   },
-   "type": "table",
-   "head": [
-    {
-     "en": "When",
-     "uk": "Коли"
-    },
-    {
-     "en": "What",
-     "uk": "Що"
-    },
-    {
-     "en": "Evidence",
-     "uk": "Докази"
-    }
-   ],
-   "rows": [
+    ],
     [
      {
-      "en": "18 Feb 2010",
-      "uk": "18 лют. 2010"
+      "en": "Telegram, platform",
+      "uk": "Telegram, платформа"
+     },
+     "@MegacampusChannel",
+     "587",
+     {
+      "en": "—",
+      "uk": "—"
      },
      {
-      "en": "OOO Megacampus registered",
-      "uk": "ТОВ «Мегакампус» зареєстровано"
-     },
-     {
-      "tag": "reported"
+      "en": "Inactive for 11 months (checked 10 Dec 2026)",
+      "uk": "Неактивний 11 місяців (перевірено 10 груд. 2026)"
      }
     ],
     [
      {
-      "en": "19 Apr 2019",
-      "uk": "19 квіт. 2019"
+      "en": "X, summit",
+      "uk": "X, саміт"
+     },
+     "@mc__summit",
+     {
+      "en": "not found",
+      "uk": "не знайдено"
      },
      {
-      "en": "ANO DPO Megacampus registered",
-      "uk": "АНО ДПО «Мегакампус» зареєстровано"
+      "en": "—",
+      "uk": "—"
      },
      {
-      "tag": "reported"
-     }
-    ],
-    [
-     {
-      "en": "31 Mar 2021",
-      "uk": "31 бер. 2021"
-     },
-     {
-      "en": "Avetov becomes general director",
-      "uk": "Аветов стає генеральним директором"
-     },
-     {
-      "tag": "reported"
-     }
-    ],
-    [
-     {
-      "en": "2023",
-      "uk": "2023"
-     },
-     {
-      "en": "Megacampus business summits in June and September and a Masshtab summit in Dubai; Masshtab club offer 30 Jun",
-      "uk": "Бізнес-саміти Megacampus у червні та вересні і саміт «Масштаб» у Дубаї; оферта клубу «Масштаб» 30 черв."
-     },
-     {
-      "tag": "claimed"
-     }
-    ],
-    [
-     {
-      "en": "2–3 Aug 2023",
-      "uk": "2–3 серп. 2023"
-     },
-     {
-      "en": "Rostelecom announces a 35% stake",
-      "uk": "Ростелеком оголошує частку 35%"
-     },
-     {
-      "tag": "reported"
-     }
-    ],
-    [
-     {
-      "en": "2–3 Dec 2024",
-      "uk": "2–3 груд. 2024"
-     },
-     {
-      "en": "First Dubai summit; 5,206 ticketed attendance counted by Guinness",
-      "uk": "Перший дубайський саміт; Guinness нарахував 5 206 за квитками"
-     },
-     {
-      "tag": "reported"
-     }
-    ],
-    [
-     {
-      "en": "16 Apr 2025",
-      "uk": "16 квіт. 2025"
-     },
-     {
-      "en": "35% registered to MosTech (Synergy-group university)",
-      "uk": "35% зареєстровано за МосТех (університет групи «Синергія»)"
-     },
-     {
-      "tag": "reported"
-     }
-    ],
-    [
-     {
-      "en": "2025",
-      "uk": "2025"
-     },
-     {
-      "en": "No summit held; OOO Megacampus revenue RUB 54.6M",
-      "uk": "Саміт не проводився; виручка ТОВ «Мегакампус» 54,6 млн руб."
-     },
-     {
-      "tag": "reported"
-     }
-    ],
-    [
-     {
-      "en": "March 2026",
-      "uk": "березень 2026"
-     },
-     {
-      "en": "Dubai summit postponed; organiser of record Synergy Advisory",
-      "uk": "Дубайський саміт перенесено; офіційний організатор Synergy Advisory"
-     },
-     {
-      "tag": "reported"
-     }
-    ],
-    [
-     {
-      "en": "18–22 Nov 2026",
-      "uk": "18–22 лист. 2026"
-     },
-     {
-      "en": "Dubai 2026: arena days 20–21 Nov",
-      "uk": "Dubai 2026: арена-дні 20–21 лист."
-     },
-     {
-      "tag": "reported"
-     }
-    ],
-    [
-     {
-      "en": "10 Dec 2026",
-      "uk": "10 груд. 2026"
-     },
-     {
-      "en": "Dubai 2027 presale open: $100 to $11,000",
-      "uk": "Відкрито пресейл Dubai 2027: від $100 до $11 000"
-     },
-     {
-      "tag": "reported"
+      "en": "Most posts found have under 600 views; highest 6,852 (2023 forum announcement)",
+      "uk": "Більшість знайдених дописів до 600 переглядів; найбільше 6 852 (анонс форуму 2023)"
      }
     ]
    ]
@@ -6726,11 +7864,388 @@ const REVIEWS=[{
     "en": "Mainland licence 1444340",
     "uk": "Ліцензія материкової зони 1444340"
    }
+  },
+  {
+   "id": "S39",
+   "t": "Dubai 2027 renewal page (membership, 21 Nov 2026 offer)",
+   "u": "https://summit.megacampus.ru/dubai27/membership",
+   "ty": {
+    "en": "Company page",
+    "uk": "Сторінка компанії"
+   },
+   "use": {
+    "en": "Membership structure, refund shares, renewal prices",
+    "uk": "Склад членства, частки при поверненні, ціни продовження"
+   }
+  },
+  {
+   "id": "S40",
+   "t": "Megacampus Platinum page",
+   "u": "https://platinum.megacampus.com/",
+   "ty": {
+    "en": "Company page",
+    "uk": "Сторінка компанії"
+   },
+   "use": {
+    "en": "Platinum Camp, missions",
+    "uk": "Platinum Camp, місії"
+   }
+  },
+  {
+   "id": "S41",
+   "t": "Entrepreneur Middle East on X",
+   "u": "https://x.com/EntMagazineME/status/2026237290121453743",
+   "ty": {
+    "en": "Press",
+    "uk": "Преса"
+   },
+   "use": {
+    "en": "WOW!HR Global at the March summit, Feb 2026",
+    "uk": "WOW!HR Global на березневому саміті, лют. 2026"
+   }
+  },
+  {
+   "id": "S42",
+   "t": "megacampus.ru: Dubai 2026 offer (rouble)",
+   "u": "https://megacampus.ru/summit/dubai26",
+   "ty": {
+    "en": "Company page",
+    "uk": "Сторінка компанії"
+   },
+   "use": {
+    "en": "Rouble presale, “2 for 1”",
+    "uk": "Рублевий пресейл «2 за 1»"
+   }
+  },
+  {
+   "id": "S43",
+   "t": "Telegram t.me/avetov, Nov 2024 posts",
+   "u": "https://t.me/s/avetov?before=1757",
+   "ty": {
+    "en": "Company / founder",
+    "uk": "Компанія / засновник"
+   },
+   "use": {
+    "en": "Dubai 2024 Platinum sold out, audience share",
+    "uk": "Platinum Dubai 2024 розпродано, частка аудиторії"
+   }
+  },
+  {
+   "id": "S44",
+   "t": "Telegram t.me/avetov, Mar 2023 posts",
+   "u": "https://t.me/s/avetov?before=1056",
+   "ty": {
+    "en": "Company / founder",
+    "uk": "Компанія / засновник"
+   },
+   "use": {
+    "en": "Masshtab club launch",
+    "uk": "Запуск клубу «Масштаб»"
+   }
+  },
+  {
+   "id": "S45",
+   "t": "Emirates News on X, 28 Oct 2024",
+   "u": "https://x.com/Emirates_News/status/1850961349540790408",
+   "ty": {
+    "en": "Press",
+    "uk": "Преса"
+   },
+   "use": {
+    "en": "Avetov on Dubai One TV",
+    "uk": "Аветов на Dubai One TV"
+   }
+  },
+  {
+   "id": "S46",
+   "t": "megacampussummit.ru (official offer, 19 Jul 2024)",
+   "u": "https://megacampussummit.ru/",
+   "ty": {
+    "en": "Company page",
+    "uk": "Сторінка компанії"
+   },
+   "use": {
+    "en": "Organiser of record 2024, rouble price ladder, Evolution",
+    "uk": "Організатор 2024, рублеві сходи цін, Evolution"
+   }
+  },
+  {
+   "id": "S47",
+   "t": "Sostav: Association of Information Business",
+   "u": "https://www.sostav.ru/publication/infobiznes-assotsiatsiya-64710.html",
+   "ty": {
+    "en": "Press",
+    "uk": "Преса"
+   },
+   "use": {
+    "en": "Founding congress, 8 Dec 2023",
+    "uk": "Установчий з’їзд, 8 груд. 2023"
+   }
+  },
+  {
+   "id": "S48",
+   "t": "Habr news on the association",
+   "u": "https://habr.com/en/news/777226",
+   "ty": {
+    "en": "Press",
+    "uk": "Преса"
+   },
+   "use": {
+    "en": "Founding congress, market estimate",
+    "uk": "Установчий з’їзд, оцінка ринку"
+   }
+  },
+  {
+   "id": "S49",
+   "t": "X post: Another Level + Megacampus Forum, Oct 2023",
+   "u": "https://x.com/MONAPROOF/status/1717954669144617267",
+   "ty": {
+    "en": "Social",
+    "uk": "Соцмережі"
+   },
+   "use": {
+    "en": "Dubai infobusiness forum",
+    "uk": "Дубайський форум з інфобізнесу"
+   }
+  },
+  {
+   "id": "S50",
+   "t": "money-event.ru: Megasummit 27 June 2023",
+   "u": "https://money-event.ru/megasummit-27june",
+   "ty": {
+    "en": "Ticket seller",
+    "uk": "Продавець квитків"
+   },
+   "use": {
+    "en": "Moscow summit prices, June 2023",
+    "uk": "Ціни московського саміту, черв. 2023"
+   }
+  },
+  {
+   "id": "S51",
+   "t": "mashtab.club: summit tariffs, Mar 2023",
+   "u": "https://mashtab.club/page33978214.html",
+   "ty": {
+    "en": "Company page",
+    "uk": "Сторінка компанії"
+   },
+   "use": {
+    "en": "Moscow summit prices, March 2023",
+    "uk": "Ціни московського саміту, бер. 2023"
+   }
+  },
+  {
+   "id": "S52",
+   "t": "Telegram @MegacampusChannel",
+   "u": "https://t.me/s/MegacampusChannel",
+   "ty": {
+    "en": "Company channel",
+    "uk": "Канал компанії"
+   },
+   "use": {
+    "en": "Platform channel, MegaAvtor webinar",
+    "uk": "Канал платформи, вебінар МегаАвтор"
+   }
+  },
+  {
+   "id": "S53",
+   "t": "TAdviser: Megacampus mobile app",
+   "u": "https://www.tadviser.ru/index.php/%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82:Megacampus_%D0%9C%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5_%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+   "ty": {
+    "en": "Press",
+    "uk": "Преса"
+   },
+   "use": {
+    "en": "App history, Rostelecom 35% listed",
+    "uk": "Історія застосунку, Ростелеком 35%"
+   }
+  },
+  {
+   "id": "S54",
+   "t": "Hightech+: Megacampus interview, 13 Oct 2021",
+   "u": "https://m.hightech.plus/2021/10/13/kak-megacampus-draivit-onlain-obrazovanie-ot-skuchnih-kursov-k-setevomu-vzaimodeistviyu",
+   "ty": {
+    "en": "Interview",
+    "uk": "Інтерв’ю"
+   },
+   "use": {
+    "en": "Mobile-first network, expansion plans",
+    "uk": "Мобільна мережа, плани розширення"
+   }
+  },
+  {
+   "id": "S55",
+   "t": "vc.ru: Megacampus, from business school to “educational anarchists”",
+   "u": "https://vc.ru/education/132276-megakampus-put-ot-biznes-shkoly-v-obrazovatelnye-anarhisty",
+   "ty": {
+    "en": "Press",
+    "uk": "Преса"
+   },
+   "use": {
+    "en": "2006 pitch, 2019 start, 2020 revenue claim",
+    "uk": "Презентація 2006, старт 2019, заява про виручку 2020"
+   }
+  },
+  {
+   "id": "S56",
+   "t": "Justia: “MC 2.0 MEGACAMPUS” trademark",
+   "u": "https://trademarks.justia.com/792/84/mc-2-0-79284167.html",
+   "ty": {
+    "en": "Registry",
+    "uk": "Реєстр"
+   },
+   "use": {
+    "en": "International and US trademark data",
+    "uk": "Дані міжнародної й американської реєстрації знака"
+   }
+  },
+  {
+   "id": "S57",
+   "t": "Meduza, 15 Jul 2019",
+   "u": "https://meduza.io/news/2019/07/15/nalogovaya-sluzhba-zablokirovala-scheta-biznes-shkoly-i-krupneyshego-chastnogo-universiteta-sinergiya",
+   "ty": {
+    "en": "Press",
+    "uk": "Преса"
+   },
+   "use": {
+    "en": "Tax service blocks Synergy-linked accounts",
+    "uk": "Податкова блокує рахунки, пов’язані із «Синергією»"
+   }
+  },
+  {
+   "id": "S58",
+   "t": "Izvestia, 6 Oct 2019",
+   "u": "https://iz.ru/929173/2019-10-06/v-shkole-sinergiia-obiasnili-dosrochnoe-zavershenie-kontcerta-ddt",
+   "ty": {
+    "en": "Press",
+    "uk": "Преса"
+   },
+   "use": {
+    "en": "Synergy Global Forum, St Petersburg, 2019",
+    "uk": "Synergy Global Forum, Санкт-Петербург, 2019"
+   }
+  },
+  {
+   "id": "S59",
+   "t": "Vedomosti, 5 Sep 2018",
+   "u": "https://www.vedomosti.ru/management/news/2018/09/05/780046-rektor-sinergii",
+   "ty": {
+    "en": "Press",
+    "uk": "Преса"
+   },
+   "use": {
+    "en": "Tony Robbins at Olimpiyskiy",
+    "uk": "Тоні Роббінс в «Олімпійському»"
+   }
+  },
+  {
+   "id": "S60",
+   "t": "RBC, 22 Nov 2017",
+   "u": "https://www.rbc.ru/own_business/22/11/2017/5a141b149a794729a6716195",
+   "ty": {
+    "en": "Press",
+    "uk": "Преса"
+   },
+   "use": {
+    "en": "Synergy forum finances and attendance",
+    "uk": "Фінанси й відвідуваність форумів «Синергії»"
+   }
+  },
+  {
+   "id": "S61",
+   "t": "The Bell: Synergy",
+   "u": "https://thebell.io/shou-dengi-i-rezhim-kak-sinergiya-stala-krupnejshim-chastnym-vuzom-v-rossii",
+   "ty": {
+    "en": "Press",
+    "uk": "Преса"
+   },
+   "use": {
+    "en": "SGF New York tickets, business-school stakes",
+    "uk": "Квитки SGF Нью-Йорк, частки бізнес-шкіл"
+   }
+  },
+  {
+   "id": "S62",
+   "t": "VOT on X: Dalai Lama meeting, 3 Aug 2017",
+   "u": "https://x.com/VOT_Tibetan/status/893349231993405441",
+   "ty": {
+    "en": "Social",
+    "uk": "Соцмережі"
+   },
+   "use": {
+    "en": "Avetov meets the Dalai Lama",
+    "uk": "Аветов зустрічається з Далай-ламою"
+   }
+  },
+  {
+   "id": "S63",
+   "t": "Hubspeakers: Avetov profile",
+   "u": "https://hubspeakers.ru/magazine/yesli-by-ne-sinergiya-torgoval-by-oruzhiyem",
+   "ty": {
+    "en": "Interview",
+    "uk": "Інтерв’ю"
+   },
+   "use": {
+    "en": "Synergy sales career",
+    "uk": "Кар’єра в продажах «Синергії»"
+   }
+  },
+  {
+   "id": "S64",
+   "t": "Teletype: Masshtab club",
+   "u": "https://teletype.in/@avetov/1sCwANocxL0",
+   "ty": {
+    "en": "Company / founder",
+    "uk": "Компанія / засновник"
+   },
+   "use": {
+    "en": "Club format and mentors",
+    "uk": "Формат клубу й ментори"
+   }
+  },
+  {
+   "id": "S65",
+   "t": "Platform tariffs, megacampus-srv.com",
+   "u": "https://megacampus-srv.com/tariffs/",
+   "ty": {
+    "en": "Company page",
+    "uk": "Сторінка компанії"
+   },
+   "use": {
+    "en": "RUB 3,000 a month subscription, creator tools",
+    "uk": "Підписка 3 000 руб. на місяць, інструменти авторів"
+   }
+  },
+  {
+   "id": "S66",
+   "t": "edu.megacampus.com: MegaAvtor",
+   "u": "https://edu.megacampus.com/megaavtor2",
+   "ty": {
+    "en": "Company page",
+    "uk": "Сторінка компанії"
+   },
+   "use": {
+    "en": "MegaAvtor programme; site now shows lapsed subscription",
+    "uk": "Програма МегаАвтор; сайт показує сторінку закінченої підписки"
+   }
+  },
+  {
+   "id": "S67",
+   "t": "First research report, 10 Dec 2026",
+   "u": "",
+   "ty": {
+    "en": "Internal",
+    "uk": "Внутрішнє"
+   },
+   "use": {
+    "en": "Referred to by the supplement; not available when this entry was written",
+    "uk": "Згадується в доповненні; на момент написання цього огляду не було доступне"
+   }
   }
  ],
  "sourceNote": {
-  "en": "Built from the supplement “Megacampus and Megacampus Summit: deep research supplement” (10 Dec 2026), which says it must be read together with a first research report of the same date. That first report was not available when this entry was written, so material found only there is missing here, such as details of the March 2026 postponement, ticket resellers and look-alike domains. Evidence tags follow the supplement. The financial model and competitor sections of the supplement were analysis; they appear here as estimates with their inputs shown, and competitors are limited to those named in sources.",
-  "uk": "Створено на основі доповнення «Megacampus and Megacampus Summit: deep research supplement» (10 груд. 2026), яке слід читати разом із першим дослідницьким звітом тієї ж дати. Цього першого звіту на момент написання не було, тому матеріалу, який є лише в ньому, тут немає: деталі перенесення в березні 2026, перепродавці квитків і домени-двійники. Позначки доказів — за доповненням. Розділи доповнення про фінансову модель і конкурентів були аналізом; тут вони подані як оцінки з показаними вхідними даними, а конкуренти обмежені названими в джерелах."
+  "en": "Built from the supplement “Megacampus and Megacampus Summit: deep research supplement” (10 Dec 2026), updated in a second pass that added history, business model by era, product catalogue, price history and X data. The supplement says it must be read with a first research report of the same date. That first report was not available when this entry was written, so material found only there is missing here, such as details of the March 2026 postponement, ticket resellers and look-alike domains; statements that cite it are marked S67. Evidence tags follow the supplement ([R] reported, [CC] company-claimed, [EST] our estimate, [UNK] not found). The financial model and competitor sections of the supplement were analysis; they appear here as estimates with their inputs shown, and competitors are limited to those named in sources.",
+  "uk": "Створено на основі доповнення «Megacampus and Megacampus Summit: deep research supplement» (10 груд. 2026), оновленого другим проходом, який додав історію, бізнес-модель за епохами, каталог продуктів, історію цін і дані про X. У доповненні сказано, що його слід читати разом із першим дослідницьким звітом тієї ж дати. Цього першого звіту на момент написання не було, тому матеріалу, який є лише в ньому, тут немає: деталі перенесення в березні 2026, перепродавці квитків і домени-двійники; твердження, що на нього посилаються, позначено S67. Позначки доказів — за доповненням ([R] за повідомленнями, [CC] заява компанії, [EST] наша оцінка, [UNK] не знайдено). Розділи доповнення про фінансову модель і конкурентів були аналізом; тут вони подані як оцінки з показаними вхідними даними, а конкуренти обмежені названими в джерелах."
  },
  "log": [
   {
@@ -6739,8 +8254,1346 @@ const REVIEWS=[{
     "en": "First review, from the research supplement of 10 Dec 2026. Facts and figures only, no evaluations. The first research report was not available.",
     "uk": "Перший огляд, на основі дослідницького доповнення від 10 груд. 2026. Лише факти й цифри, без оцінок. Першого дослідницького звіту в наявності не було."
    }
+  },
+  {
+   "d": "2026-12-11",
+   "t": {
+    "en": "Updated from the second pass of the research supplement: added History and business model over time, three diagrams (eras, filed accounts, attendance), a structure diagram, product catalogue, membership structure, price history 2020–2026, 2006–2019 background and 29 sources.",
+    "uk": "Оновлено за другим проходом дослідницького доповнення: додано розділ «Історія та бізнес-модель у часі», діаграми (епохи, подана звітність, відвідуваність), схему структури, каталог продуктів, склад членства, історію цін 2020–2026, довідку 2006–2019 і 29 джерел."
+   }
   }
- ]
+ ],
+ "history": {
+  "title": {
+   "en": "History and business model over time",
+   "uk": "Історія та бізнес-модель у часі"
+  },
+  "intro": {
+   "en": "The Megacampus name dates to 2006 and its trademark to 2011, both on the Synergy side. The business Avetov runs today grew out of his Synergy forum years and has changed format five times since 2019. Each era kept the speaker network and arena approach from the Synergy years; the product sold around them changed. Tags in the tables: [R] reported, [CC] company-claimed.",
+   "uk": "Назва Megacampus датується 2006 роком, а торгова марка — 2011, обидва на боці «Синергії». Бізнес, яким Аветов керує сьогодні, виріс із його років у форумах «Синергії» і з 2019 року п’ять разів змінював формат. Кожна епоха зберігала мережу спікерів і арена-підхід часів «Синергії»; змінювався продукт, який продають навколо них. Позначки в таблицях: [R] за повідомленнями, [CC] заява компанії."
+  },
+  "model": {
+   "title": {
+    "en": "Business model, era by era",
+    "uk": "Бізнес-модель, епоха за епохою"
+   },
+   "head": [
+    {
+     "en": "Era",
+     "uk": "Епоха"
+    },
+    {
+     "en": "Years",
+     "uk": "Роки"
+    },
+    {
+     "en": "What was sold",
+     "uk": "Що продавали"
+    },
+    {
+     "en": "Price point",
+     "uk": "Рівень цін"
+    },
+    {
+     "en": "Buyers",
+     "uk": "Покупці"
+    },
+    {
+     "en": "How it earned",
+     "uk": "Як заробляла"
+    },
+    {
+     "en": "Seller of record",
+     "uk": "Продавець за документами"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "en": "Synergy forums (predecessor)",
+      "uk": "Форуми «Синергії» (попередник)"
+     },
+     "2015–2019",
+     {
+      "en": "Arena forum tickets, recorded star-author courses, MBA",
+      "uk": "Квитки на арена-форуми, записані курси зірок, MBA"
+     },
+     {
+      "en": "RUB 15,000–500,000 a ticket; $2,000–10,000 in New York",
+      "uk": "15 000–500 000 руб. за квиток; $2 000–10 000 у Нью-Йорку"
+     },
+     {
+      "en": "Russian small and mid-size business owners; about half new to business education (Avetov) [CC]",
+      "uk": "Російські власники малого й середнього бізнесу; приблизно половина — нові в бізнес-освіті (Аветов) [CC]"
+     },
+     {
+      "en": "Forums ~30%, online courses ~30%, MBA and corporate ~40% of school turnover (2017); partner schools sold tickets for commission; 200–300 sales staff [R]",
+      "uk": "Форуми ~30%, онлайн-курси ~30%, MBA і корпоративні ~40% обороту школи (2017); партнерські школи продавали квитки за комісію; 200–300 продавців [R]"
+     },
+     {
+      "en": "Synergy Business School",
+      "uk": "Synergy Business School"
+     }
+    ],
+    [
+     {
+      "en": "Subscription online university",
+      "uk": "Онлайн-університет за підпискою"
+     },
+     "2019–2021",
+     {
+      "en": "One subscription to all courses, including Adizes and Shoul",
+      "uk": "Одна підписка на всі курси, зокрема Адізеса й Шоула"
+     },
+     {
+      "en": "$250–400 per course, then RUB 2,500 or $35 a month; $30 a month falling to $10",
+      "uk": "$250–400 за курс, потім 2 500 руб. або $35 на місяць; $30 на місяць, далі $10"
+     },
+     {
+      "en": "Mass learners; stated target households earning $150–300 a month [CC]",
+      "uk": "Масові учні; заявлена ціль — домогосподарства з доходом $150–300 на місяць [CC]"
+     },
+     {
+      "en": "Subscriptions; $1.8M revenue claimed for Q1 2020 [CC]",
+      "uk": "Підписки; заявлено $1,8 млн виручки за 1 кв. 2020 [CC]"
+     },
+     {
+      "en": "US parent (Los Angeles HQ, Denver registration) [CC]; the Russian OOO filed no revenue 2014–2020 [R]",
+      "uk": "Американська материнська компанія (штаб у Лос-Анджелесі, реєстрація в Денвері) [CC]; російське ТОВ не подавало виручку за 2014–2020 [R]"
+     }
+    ],
+    [
+     {
+      "en": "Education social network and creator platform",
+      "uk": "Освітня соцмережа й платформа для авторів"
+     },
+     "2021–2023",
+     {
+      "en": "Mobile app (micro-lessons, audio rooms, ratings), course builder for authors, “MegaAvtor” programme",
+      "uk": "Мобільний застосунок (мікро-уроки, аудіокімнати, рейтинги), конструктор курсів для авторів, програма «МегаАвтор»"
+     },
+     {
+      "en": "RUB 3,000 a month; courses one-off or by subscription",
+      "uk": "3 000 руб. на місяць; курси разово чи за підпискою"
+     },
+     {
+      "en": "Experts, online-school owners, producers",
+      "uk": "Експерти, власники онлайн-шкіл, продюсери"
+     },
+     {
+      "en": "Subscriptions and course sales; Rostelecom takes 35% (2023) [R]",
+      "uk": "Підписки й продаж курсів; Ростелеком отримує 35% (2023) [R]"
+     },
+     {
+      "en": "OOO Megacampus: RUB 38.7M revenue (2021), 12.8M (2022) [R]",
+      "uk": "ТОВ «Мегакампус»: виручка 38,7 млн руб. (2021), 12,8 млн (2022) [R]"
+     }
+    ],
+    [
+     {
+      "en": "Moscow summits and clubs",
+      "uk": "Московські саміти й клуби"
+     },
+     "2023",
+     {
+      "en": "VK Stadium summits bundled with platform access; Masshtab club; Fame club; Dubai infobusiness forum",
+      "uk": "Саміти на VK Stadium разом із доступом до платформи; клуб «Масштаб»; Fame club; дубайський форум з інфобізнесу"
+     },
+     {
+      "en": "Summit RUB 14,900–59,900; club RUB 300,000–1,200,000",
+      "uk": "Саміт 14 900–59 900 руб.; клуб 300 000–1 200 000 руб."
+     },
+     {
+      "en": "Entrepreneurs, top managers, online-school owners",
+      "uk": "Підприємці, топменеджери, власники онлайн-шкіл"
+     },
+     {
+      "en": "Tickets plus 1–12 months of platform access; club fees [R]",
+      "uk": "Квитки плюс 1–12 місяців доступу до платформи; клубні внески [R]"
+     },
+     {
+      "en": "OOO Megacampus: RUB 94.4M (2023) [R]",
+      "uk": "ТОВ «Мегакампус»: 94,4 млн руб. (2023) [R]"
+     }
+    ],
+    [
+     {
+      "en": "Dubai arena summit",
+      "uk": "Дубайський арена-саміт"
+     },
+     "2024–2026",
+     {
+      "en": "Tiered seats bundled with star courses and the Evolution community; Platinum dinner with speakers",
+      "uk": "Квитки за рівнями разом із курсами зірок і спільнотою Evolution; вечеря Platinum зі спікерами"
+     },
+     {
+      "en": "$45–1,600 a seat; Platinum $10,000–20,000",
+      "uk": "$45–1 600 за місце; Platinum $10 000–20 000"
+     },
+     {
+      "en": "International founders; 70% non-Russian-speaking in 2024 (Avetov) [CC]",
+      "uk": "Міжнародні засновники; 70% нерозмовляючих російською у 2024 (Аветов) [CC]"
+     },
+     {
+      "en": "Platinum, VIP and sponsors; the 2026 show lost about $500,000 [CC]",
+      "uk": "Platinum, VIP і спонсори; шоу 2026 зазнало збитку близько $500 000 [CC]"
+     },
+     {
+      "en": "OOO Megacampus for rouble buyers; Megacampus Technologies / Events L.L.C for others; Synergy Advisory as organiser of record [R]",
+      "uk": "ТОВ «Мегакампус» для покупців у рублях; Megacampus Technologies / Events L.L.C для інших; Synergy Advisory як організатор за документами [R]"
+     }
+    ],
+    [
+     {
+      "en": "Annual membership",
+      "uk": "Річне членство"
+     },
+     "2026–",
+     {
+      "en": "Megacampus People: lecture library, 10 online sessions, chat, one in-person privilege; Platinum Camp; campuses; missions",
+      "uk": "Megacampus People: бібліотека лекцій, 10 онлайн-сесій, чат, одна очна привілея; Platinum Camp; кампуси; місії"
+     },
+     {
+      "en": "$100–250 entry; $1,100–1,600 VIP; $11,000–15,000 Platinum",
+      "uk": "$100–250 вхід; $1 100–1 600 VIP; $11 000–15 000 Platinum"
+     },
+     {
+      "en": "Entrepreneurs, marketing and HR directors, founders with $5M+ capital",
+      "uk": "Підприємці, директори з маркетингу та HR, засновники з капіталом від $5 млн"
+     },
+     {
+      "en": "Annual renewal; referral and sponsor programmes [R]",
+      "uk": "Щорічне продовження; реферальна та спонсорська програми [R]"
+     },
+     {
+      "en": "MEGACAMPUS EVENTS L.L.C; OOO Megacampus for Russian buyers [R]",
+      "uk": "MEGACAMPUS EVENTS L.L.C; ТОВ «Мегакампус» для російських покупців [R]"
+     }
+    ]
+   ]
+  },
+  "changesTitle": {
+   "en": "What changed between eras",
+   "uk": "Що змінювалося між епохами"
+  },
+  "changes": [
+   {
+    "en": "From product to access: in 2020 the customer bought courses; since 2023 courses are bundled into event tickets (1–12 months of platform access in 2023, named star courses in 2024–2026); since 2026 the event seat is bundled into a membership.",
+    "uk": "Від продукту до доступу: у 2020 клієнт купував курси; з 2023 курси входять у квитки на події (1–12 місяців доступу до платформи у 2023, іменні курси зірок у 2024–2026); з 2026 місце на події входить у членство."
+   },
+   {
+    "en": "Entry price and top price: entry fell from $35 a month to $45–150 a year, while the top tier rose to $10,000–20,000; about 100 Platinum buyers carried the 2026 event, per the founder [CC].",
+    "uk": "Вхідна й верхня ціна: вхід знизився з $35 на місяць до $45–150 на рік, а верхній рівень піднявся до $10 000–20 000; близько 100 покупців Platinum забезпечили подію 2026, за словами засновника [CC]."
+   },
+   {
+    "en": "From Russia to Dubai: Russian accounts peaked in 2024; international sales run through a Dubai mainland company since 2025.",
+    "uk": "З Росії до Дубая: російська звітність мала пік у 2024; міжнародні продажі йдуть через дубайську материкову компанію з 2025."
+   },
+   {
+    "en": "From platform to organiser: in 2023 the stated business was a peer-to-peer course platform; in 2025 the Moscow company's whole revenue was coded “platform access”, the contract form under which it sells event participation.",
+    "uk": "Від платформи до організатора: у 2023 заявлений бізнес — рівноправна (P2P) платформа курсів; у 2025 уся виручка московської компанії кодована як «доступ до платформи» — форма договору, за якою вона продає участь у подіях."
+   }
+  ],
+  "timeline": {
+   "title": {
+    "en": "Timeline, 2003–2026",
+    "uk": "Хронологія, 2003–2026"
+   },
+   "head": [
+    {
+     "en": "Date",
+     "uk": "Дата"
+    },
+    {
+     "en": "Event",
+     "uk": "Подія"
+    },
+    {
+     "en": "Evidence",
+     "uk": "Докази"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "en": "1 Dec 2026",
+      "uk": "1 груд. 2026"
+     },
+     {
+      "en": "Avetov visits Kyrgyzstan at the state tourism agency's invitation",
+      "uk": "Аветов відвідує Киргизстан за запрошенням державної туристичної агенції"
+     },
+     {
+      "tag": "claimed",
+      "en": "S13",
+      "uk": "S13"
+     }
+    ],
+    [
+     {
+      "en": "21 Nov 2026",
+      "uk": "21 лист. 2026"
+     },
+     {
+      "en": "Dubai 2027 renewal offer published, $100–11,000",
+      "uk": "Опубліковано пропозицію продовження Dubai 2027, $100–11 000"
+     },
+     {
+      "tag": "reported",
+      "en": "S39",
+      "uk": "S39"
+     }
+    ],
+    [
+     {
+      "en": "18–22 Nov 2026",
+      "uk": "18–22 лист. 2026"
+     },
+     {
+      "en": "Megacampus Dubai 2026: 7,840 five-day participants, 6,200 in the arena, loss about $500,000",
+      "uk": "Megacampus Dubai 2026: 7 840 учасників за п’ять днів, 6 200 на арені, збиток близько $500 000"
+     },
+     {
+      "tag": "claimed",
+      "en": "S13",
+      "uk": "S13"
+     }
+    ],
+    [
+     {
+      "en": "13 Nov 2026",
+      "uk": "13 лист. 2026"
+     },
+     {
+      "en": "Searches at Synergy; vice-rector Mikhail Erofeev detained over a state contract",
+      "uk": "Обшуки в «Синергії»; віцеректора Михайла Єрофєєва затримано через держконтракт"
+     },
+     {
+      "tag": "reported",
+      "en": "S35",
+      "uk": "S35"
+     }
+    ],
+    [
+     {
+      "en": "5 Aug 2026",
+      "uk": "5 серп. 2026"
+     },
+     {
+      "en": "Job ad for a head of B2B sales names Baku and Dubai as summit cities",
+      "uk": "Вакансія керівника B2B-продажів називає Баку й Дубай містами самітів"
+     },
+     {
+      "tag": "reported",
+      "en": "S33",
+      "uk": "S33"
+     }
+    ],
+    [
+     {
+      "en": "23 Jun 2026",
+      "uk": "23 черв. 2026"
+     },
+     {
+      "en": "MEGACAMPUS EVENTS L.L.C policies take effect; People membership follows (offer of 1 Sep 2026)",
+      "uk": "Набирають чинності політики MEGACAMPUS EVENTS L.L.C; далі членство People (оферта від 1 вер. 2026)"
+     },
+     {
+      "tag": "reported",
+      "en": "S39",
+      "uk": "S39"
+     }
+    ],
+    [
+     {
+      "en": "3 Mar 2026",
+      "uk": "3 бер. 2026"
+     },
+     {
+      "en": "6–7 March summit postponed over regional airspace closure; moved to September, then November",
+      "uk": "Саміт 6–7 березня перенесено через закриття повітряного простору регіону; перенесено на вересень, потім на листопад"
+     },
+     {
+      "tag": "reported",
+      "en": "S67",
+      "uk": "S67"
+     }
+    ],
+    [
+     {
+      "en": "Feb 2026",
+      "uk": "лют. 2026"
+     },
+     {
+      "en": "WOW!HR Global announced as part of the March summit",
+      "uk": "WOW!HR Global оголошено частиною березневого саміту"
+     },
+     {
+      "tag": "reported",
+      "en": "S41",
+      "uk": "S41"
+     }
+    ],
+    [
+     {
+      "en": "27 Jan 2026",
+      "uk": "27 січ. 2026"
+     },
+     {
+      "en": "DIA Holdings confirmed as partner",
+      "uk": "DIA Holdings підтверджено як партнера"
+     },
+     {
+      "tag": "claimed",
+      "en": "S20",
+      "uk": "S20"
+     }
+    ],
+    [
+     {
+      "en": "Jun–Oct 2025",
+      "uk": "черв.–жовт. 2025"
+     },
+     {
+      "en": "Dubai 2026 presale opens with “2 for 1” rouble tickets, then rouble and dollar ladders",
+      "uk": "Починається пресейл Dubai 2026 з рублевими квитками «2 за 1», далі рублеві й доларові сходи цін"
+     },
+     {
+      "tag": "reported",
+      "en": "S42",
+      "uk": "S42"
+     }
+    ],
+    [
+     {
+      "en": "16 Apr 2025",
+      "uk": "16 квіт. 2025"
+     },
+     {
+      "en": "Moscow Technological Institute registered as 35% holder of OOO Megacampus",
+      "uk": "Московський технологічний інститут зареєстровано власником 35% ТОВ «Мегакампус»"
+     },
+     {
+      "tag": "reported",
+      "en": "S1",
+      "uk": "S1"
+     }
+    ],
+    [
+     {
+      "en": "2–3 Dec 2024",
+      "uk": "2–3 груд. 2024"
+     },
+     {
+      "en": "First Dubai summit, Coca-Cola Arena; Guinness counts 5,206 ticketed spectators",
+      "uk": "Перший дубайський саміт, Coca-Cola Arena; Guinness нараховує 5 206 глядачів за квитками"
+     },
+     {
+      "tag": "reported",
+      "en": "S67",
+      "uk": "S67"
+     }
+    ],
+    [
+     {
+      "en": "Nov 2024",
+      "uk": "лист. 2024"
+     },
+     {
+      "en": "Platinum at $20,000 sold out; Avetov says 70% of the audience is not Russian-speaking",
+      "uk": "Platinum за $20 000 розпродано; Аветов каже, що 70% аудиторії не російськомовні"
+     },
+     {
+      "tag": "claimed",
+      "en": "S43",
+      "uk": "S43"
+     }
+    ],
+    [
+     {
+      "en": "28 Oct 2024",
+      "uk": "28 жовт. 2024"
+     },
+     {
+      "en": "Avetov on Dubai One TV announcing the summit",
+      "uk": "Аветов на Dubai One TV анонсує саміт"
+     },
+     {
+      "tag": "reported",
+      "en": "S45",
+      "uk": "S45"
+     }
+    ],
+    [
+     {
+      "en": "19 Jul 2024",
+      "uk": "19 лип. 2024"
+     },
+     {
+      "en": "Russian offer for Dubai 2024 names Synergy Advisory as organiser",
+      "uk": "Російська оферта на Dubai 2024 називає організатором Synergy Advisory"
+     },
+     {
+      "tag": "reported",
+      "en": "S46",
+      "uk": "S46"
+     }
+    ],
+    [
+     {
+      "en": "8 Dec 2023",
+      "uk": "8 груд. 2023"
+     },
+     {
+      "en": "Founding congress of the Association of Information Business, headed by Avetov; he puts the market at RUB 120–123bn",
+      "uk": "Установчий з’їзд Асоціації інформаційного бізнесу, яку очолив Аветов; він оцінює ринок у 120–123 млрд руб."
+     },
+     {
+      "tag": "reported",
+      "en": "S47 S48",
+      "uk": "S47 S48"
+     }
+    ],
+    [
+     {
+      "en": "28 Oct 2023",
+      "uk": "28 жовт. 2023"
+     },
+     {
+      "en": "“Another Level + Megacampus Forum” on infobusiness, Dubai",
+      "uk": "«Another Level + Megacampus Forum» про інфобізнес, Дубай"
+     },
+     {
+      "tag": "reported",
+      "en": "S49",
+      "uk": "S49"
+     }
+    ],
+    [
+     {
+      "en": "2–3 Aug 2023",
+      "uk": "2–3 серп. 2023"
+     },
+     {
+      "en": "Rostelecom announces it will take 35%",
+      "uk": "Ростелеком оголошує, що отримає 35%"
+     },
+     {
+      "tag": "reported",
+      "en": "S7",
+      "uk": "S7"
+     }
+    ],
+    [
+     {
+      "en": "30 Jun 2023",
+      "uk": "30 черв. 2023"
+     },
+     {
+      "en": "Masshtab club offer: RUB 350,000 for 3 months, RUB 1.2M a year",
+      "uk": "Оферта клубу «Масштаб»: 350 000 руб. за 3 місяці, 1,2 млн руб. на рік"
+     },
+     {
+      "tag": "reported",
+      "en": "S28",
+      "uk": "S28"
+     }
+    ],
+    [
+     {
+      "en": "27 Jun 2023",
+      "uk": "27 черв. 2023"
+     },
+     {
+      "en": "Megacampus Summit, VK Stadium, Moscow",
+      "uk": "Megacampus Summit, VK Stadium, Москва"
+     },
+     {
+      "tag": "reported",
+      "en": "S50",
+      "uk": "S50"
+     }
+    ],
+    [
+     {
+      "en": "23 May 2023",
+      "uk": "23 трав. 2023"
+     },
+     {
+      "en": "Charter capital raised to RUB 384,615.39",
+      "uk": "Статутний капітал збільшено до 384 615,39 руб."
+     },
+     {
+      "tag": "reported",
+      "en": "S1",
+      "uk": "S1"
+     }
+    ],
+    [
+     {
+      "en": "29–30 Mar 2023",
+      "uk": "29–30 бер. 2023"
+     },
+     {
+      "en": "Megacampus Summit, VK Stadium (1,000+ claimed); Masshtab club launched there",
+      "uk": "Megacampus Summit, VK Stadium (заявлено 1 000+); там запущено клуб «Масштаб»"
+     },
+     {
+      "tag": "reported",
+      "en": "S51 S44",
+      "uk": "S51 S44"
+     }
+    ],
+    [
+     {
+      "en": "1 Apr 2022",
+      "uk": "1 квіт. 2022"
+     },
+     {
+      "en": "Avetov moderates Synergy Dubai Forum as “founder of the Megacampus educational platform”",
+      "uk": "Аветов модерує Synergy Dubai Forum як «засновник освітньої платформи Megacampus»"
+     },
+     {
+      "tag": "reported",
+      "en": "S67",
+      "uk": "S67"
+     }
+    ],
+    [
+     {
+      "en": "17 Feb 2022",
+      "uk": "17 лют. 2022"
+     },
+     {
+      "en": "Webinar launching the MegaAvtor programme for experts",
+      "uk": "Вебінар із запуску програми «МегаАвтор» для експертів"
+     },
+     {
+      "tag": "reported",
+      "en": "S52",
+      "uk": "S52"
+     }
+    ],
+    [
+     {
+      "en": "10 Nov 2021",
+      "uk": "10 лист. 2021"
+     },
+     {
+      "en": "App update: subscription courses and user-made courses; audio rooms become secondary",
+      "uk": "Оновлення застосунку: курси за підпискою та курси користувачів; аудіокімнати стають другорядними"
+     },
+     {
+      "tag": "reported",
+      "en": "S53",
+      "uk": "S53"
+     }
+    ],
+    [
+     {
+      "en": "13 Oct 2021",
+      "uk": "13 жовт. 2021"
+     },
+     {
+      "en": "Interview: mobile-first learning network, US launch planned, then India and China",
+      "uk": "Інтерв’ю: мобільна освітня мережа, заплановано запуск у США, далі Індія й Китай"
+     },
+     {
+      "tag": "claimed",
+      "en": "S54",
+      "uk": "S54"
+     }
+    ],
+    [
+     {
+      "en": "31 Mar 2021",
+      "uk": "31 бер. 2021"
+     },
+     {
+      "en": "Avetov becomes general director of OOO Megacampus",
+      "uk": "Аветов стає генеральним директором ТОВ «Мегакампус»"
+     },
+     {
+      "tag": "reported",
+      "en": "S2",
+      "uk": "S2"
+     }
+    ],
+    [
+     {
+      "en": "27 Jan 2021",
+      "uk": "27 січ. 2021"
+     },
+     {
+      "en": "Podcast: subscription at $30 a month; HQ Los Angeles, registered in Denver; still rector of Synergy Business School",
+      "uk": "Подкаст: підписка $30 на місяць; штаб у Лос-Анджелесі, реєстрація в Денвері; досі ректор Synergy Business School"
+     },
+     {
+      "tag": "claimed",
+      "en": "S11",
+      "uk": "S11"
+     }
+    ],
+    [
+     {
+      "en": "5 Jun 2020",
+      "uk": "5 черв. 2020"
+     },
+     {
+      "en": "vc.ru: subscription at RUB 2,500 or $35 a month; $1.8M revenue claimed for Q1 2020",
+      "uk": "vc.ru: підписка 2 500 руб. або $35 на місяць; заявлено $1,8 млн виручки за 1 кв. 2020"
+     },
+     {
+      "tag": "claimed",
+      "en": "S55",
+      "uk": "S55"
+     }
+    ],
+    [
+     {
+      "en": "26 Feb 2020",
+      "uk": "26 лют. 2020"
+     },
+     {
+      "en": "US designation of the “MC 2.0 MEGACAMPUS” mark filed in the name of Moscow University for Industry and Finance (Synergy); registered 12 Jan 2021",
+      "uk": "Подано американську ознаку знака «MC 2.0 MEGACAMPUS» на ім’я Московського університету промисловості та фінансів («Синергія»); зареєстровано 12 січ. 2021"
+     },
+     {
+      "tag": "reported",
+      "en": "S56",
+      "uk": "S56"
+     }
+    ],
+    [
+     {
+      "en": "2019",
+      "uk": "2019"
+     },
+     {
+      "en": "Avetov says he went to Silicon Valley and co-founded the online university; ANO DPO Megacampus registered 19 Apr 2019",
+      "uk": "Аветов каже, що поїхав у Силіконову долину й співзаснував онлайн-університет; АНО ДПО «Мегакампус» зареєстровано 19 квіт. 2019"
+     },
+     {
+      "tag": "reported",
+      "en": "S55 S4",
+      "uk": "S55 S4"
+     }
+    ],
+    [
+     {
+      "en": "Jun–Jul 2019",
+      "uk": "черв.–лип. 2019"
+     },
+     {
+      "en": "Tax service blocks Synergy-linked accounts; The Bell reports sale of business-school stakes",
+      "uk": "Податкова блокує рахунки, пов’язані із «Синергією»; The Bell повідомляє про продаж часток бізнес-шкіл"
+     },
+     {
+      "tag": "reported",
+      "en": "S57 S61",
+      "uk": "S57 S61"
+     }
+    ],
+    [
+     {
+      "en": "4–5 Oct 2019",
+      "uk": "4–5 жовт. 2019"
+     },
+     {
+      "en": "Synergy Global Forum, St Petersburg; Avetov speaks for it as business-school rector",
+      "uk": "Synergy Global Forum, Санкт-Петербург; Аветов виступає від імені школи як ректор"
+     },
+     {
+      "tag": "reported",
+      "en": "S58",
+      "uk": "S58"
+     }
+    ],
+    [
+     {
+      "en": "1 Sep 2018",
+      "uk": "1 вер. 2018"
+     },
+     {
+      "en": "Tony Robbins at Olimpiyskiy: 26,200 attendees, $1M fee (Avetov)",
+      "uk": "Тоні Роббінс в «Олімпійському»: 26 200 глядачів, гонорар $1 млн (Аветов)"
+     },
+     {
+      "tag": "claimed",
+      "en": "S59",
+      "uk": "S59"
+     }
+    ],
+    [
+     {
+      "en": "Nov 2017",
+      "uk": "лист. 2017"
+     },
+     {
+      "en": "SGF Moscow, Olimpiyskiy: budget over RUB 400M, tickets RUB 15,000–500,000",
+      "uk": "SGF Москва, «Олімпійський»: бюджет понад 400 млн руб., квитки 15 000–500 000 руб."
+     },
+     {
+      "tag": "reported",
+      "en": "S60",
+      "uk": "S60"
+     }
+    ],
+    [
+     {
+      "en": "27–28 Oct 2017",
+      "uk": "27–28 жовт. 2017"
+     },
+     {
+      "en": "SGF New York, Madison Square Garden: about 5,000; Avetov claims $5M revenue and $250k profit; The Bell reports tickets cut to $100, then free",
+      "uk": "SGF Нью-Йорк, Madison Square Garden: близько 5 000; Аветов заявляє $5 млн виручки і $250 тис. прибутку; The Bell повідомляє про зниження ціни до $100, потім безкоштовні квитки"
+     },
+     {
+      "tag": "reported",
+      "en": "S60 S61",
+      "uk": "S60 S61"
+     }
+    ],
+    [
+     {
+      "en": "Sep 2017",
+      "uk": "вер. 2017"
+     },
+     {
+      "en": "“Transformation” free event at Olimpiyskiy, 18,000; Moscow city paid RUB 18M",
+      "uk": "Безкоштовний захід «Трансформація» в «Олімпійському», 18 000; місто Москва заплатило 18 млн руб."
+     },
+     {
+      "tag": "reported",
+      "en": "S60",
+      "uk": "S60"
+     }
+    ],
+    [
+     {
+      "en": "3 Aug 2017",
+      "uk": "3 серп. 2017"
+     },
+     {
+      "en": "Avetov, as Synergy Business School CEO, meets the Dalai Lama in Delhi",
+      "uk": "Аветов як CEO Synergy Business School зустрічається з Далай-ламою в Делі"
+     },
+     {
+      "tag": "reported",
+      "en": "S62",
+      "uk": "S62"
+     }
+    ],
+    [
+     {
+      "en": "2016",
+      "uk": "2016"
+     },
+     {
+      "en": "SGF Moscow: 6,100; partner schools sell tickets for commission",
+      "uk": "SGF Москва: 6 100; партнерські школи продають квитки за комісію"
+     },
+     {
+      "tag": "reported",
+      "en": "S60",
+      "uk": "S60"
+     }
+    ],
+    [
+     {
+      "en": "Nov 2015",
+      "uk": "лист. 2015"
+     },
+     {
+      "en": "First SGF, Crocus City Hall: 4,500 at about RUB 20,000 a ticket; cost RUB 80M; RUB 10M profit claimed",
+      "uk": "Перший SGF, Crocus City Hall: 4 500 за ~20 000 руб. за квиток; витрати 80 млн руб.; заявлено прибуток 10 млн руб."
+     },
+     {
+      "tag": "reported",
+      "en": "S60",
+      "uk": "S60"
+     }
+    ],
+    [
+     {
+      "en": "2014",
+      "uk": "2014"
+     },
+     {
+      "en": "Avetov becomes rector of Synergy Business School, hires sales and marketing staff, moves programmes online",
+      "uk": "Аветов стає ректором Synergy Business School, наймає продажі й маркетинг, переносить програми онлайн"
+     },
+     {
+      "tag": "reported",
+      "en": "S60",
+      "uk": "S60"
+     }
+    ],
+    [
+     {
+      "en": "20 Sep 2011",
+      "uk": "20 вер. 2011"
+     },
+     {
+      "en": "International registration 1103273 of the “MC 2.0 MEGACAMPUS” mark",
+      "uk": "Міжнародна реєстрація 1103273 знака «MC 2.0 MEGACAMPUS»"
+     },
+     {
+      "tag": "reported",
+      "en": "S56",
+      "uk": "S56"
+     }
+    ],
+    [
+     {
+      "en": "18 Feb 2010",
+      "uk": "18 лют. 2010"
+     },
+     {
+      "en": "OOO Megacampus registered by Avetov and Lobov; Lobov buys the business school the same year",
+      "uk": "ТОВ «Мегакампус» зареєстровано Аветовим і Лобовим; Лобов того ж року купує бізнес-школу"
+     },
+     {
+      "tag": "reported",
+      "en": "S8 S60",
+      "uk": "S8 S60"
+     }
+    ],
+    [
+     {
+      "en": "2006",
+      "uk": "2006"
+     },
+     {
+      "en": "Lobov pitches a learning platform called Megacampus in Silicon Valley",
+      "uk": "Лобов презентує навчальну платформу Megacampus у Силіконовій долині"
+     },
+     {
+      "tag": "claimed",
+      "en": "S55",
+      "uk": "S55"
+     }
+    ],
+    [
+     {
+      "en": "c. 2003",
+      "uk": "бл. 2003"
+     },
+     {
+      "en": "Avetov joins Synergy at 17 as a teacher, moves to sales, later commercial director over about 300 sellers",
+      "uk": "Аветов приходить у «Синергію» у 17 років викладачем, переходить у продажі, згодом комерційний директор над ~300 продавцями"
+     },
+     {
+      "tag": "claimed",
+      "en": "S63",
+      "uk": "S63"
+     }
+    ]
+   ],
+   "foot": {
+    "en": "No dated report of Avetov leaving Synergy Business School was found.",
+    "uk": "Датованого повідомлення про вихід Аветова з Synergy Business School не знайдено."
+   }
+  }
+ },
+ "diagrams": {
+  "snap": [
+   {
+    "type": "flow",
+    "title": {
+     "en": "Two companies sell the same summit: Moscow for rouble buyers, Dubai for the rest",
+     "uk": "Дві компанії продають той самий саміт: Москва — покупцям у рублях, Дубай — решті"
+    },
+    "rows": [
+     {
+      "cells": [
+       {
+        "h": {
+         "en": "Russian-speaking buyers",
+         "uk": "Російськомовні покупці"
+        },
+        "l": [
+         {
+          "en": "Pay in roubles under the Russian offer",
+          "uk": "Платять у рублях за російською офертою"
+         }
+        ]
+       },
+       {
+        "h": {
+         "en": "International buyers",
+         "uk": "Міжнародні покупці"
+        },
+        "l": [
+         {
+          "en": "Pay in USD or AED; English offer, Platinumlist",
+          "uk": "Платять у USD або AED; англомовна оферта, Platinumlist"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "ar": [
+       {
+        "en": "↓ pay",
+        "uk": "↓ платять"
+       },
+       {
+        "en": "↓ pay",
+        "uk": "↓ платять"
+       }
+      ]
+     },
+     {
+      "cells": [
+       {
+        "h": "OOO Megacampus, Moscow",
+        "l": [
+         {
+          "en": "INN 7719743262; sells platform access",
+          "uk": "ІПН 7719743262; продає доступ до платформи"
+         },
+         {
+          "en": "Avetov 32.5%, Lobov 32.5%, Moscow Technological Institute 35%",
+          "uk": "Аветов 32,5%, Лобов 32,5%, Московський технологічний інститут 35%"
+         }
+        ]
+       },
+       {
+        "h": "MEGACAMPUS EVENTS L.L.C, Dubai",
+        "l": [
+         {
+          "en": "Mainland licence 1444340, single owner",
+          "uk": "Ліцензія материкової зони 1444340, єдиний власник"
+         },
+         {
+          "en": "Formerly Megacampus Technologies Co.",
+          "uk": "Раніше Megacampus Technologies Co."
+         },
+         {
+          "en": "Owner and manager not public",
+          "uk": "Власник і керівник не публічні"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "lbl": {
+       "en": "Synergy-branded delivery partners in Dubai",
+       "uk": "Партнери з організації в Дубаї під брендом «Синергії»"
+      },
+      "cells": [
+       {
+        "h": "Synergy Business School Dubai",
+        "l": [
+         {
+          "en": "Founders Gevorg and Gagik Muradyan",
+          "uk": "Засновники Геворг і Гагік Мурадяни"
+         },
+         {
+          "en": "Co-organiser 2024; sells seats on bs-dubai.com",
+          "uk": "Співорганізатор 2024; продає місця на bs-dubai.com"
+         }
+        ]
+       },
+       {
+        "h": "Synergy Advisory, Dubai",
+        "l": [
+         {
+          "en": "Licence 916546, The One Tower, Barsha Heights",
+          "uk": "Ліцензія 916546, The One Tower, Barsha Heights"
+         },
+         {
+          "en": "Co-founders Ilya Melnichuk, Walid AlNuseirat",
+          "uk": "Співзасновники Ілля Мельничук, Валід АльНусейрат"
+         },
+         {
+          "en": "Organiser of record 2024 and March 2026; Melnichuk says he led 2024 delivery",
+          "uk": "Організатор за документами 2024 і березня 2026; Мельничук каже, що керував організацією 2024"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "lbl": "",
+      "cells": [
+       {
+        "soft": true,
+        "h": {
+         "en": "Partners and venue, Dubai 2026",
+         "uk": "Партнери й майданчик, Дубай 2026"
+        },
+        "l": [
+         {
+          "en": "DIA Holding, general partner · Dubai DET, official sponsor · Dubai South Business Hub · Coca-Cola Arena",
+          "uk": "DIA Holding, генеральний партнер · Dubai DET, офіційний спонсор · Dubai South Business Hub · Coca-Cola Arena"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "cap": {
+     "en": "Entities and roles as shown in registries, offers and partner pages, Dec 2026 · 2 sellers, 2 delivery partners",
+     "uk": "Юрособи й ролі за реєстрами, офертами та сторінками партнерів, груд. 2026 · 2 продавці, 2 партнери з організації"
+    }
+   }
+  ],
+  "hist": [
+   {
+    "type": "eras",
+    "title": {
+     "en": "Six formats in 23 years, from Synergy arena forums to a Dubai membership",
+     "uk": "Шість форматів за 23 роки: від арена-форумів «Синергії» до дубайського членства"
+    },
+    "items": [
+     {
+      "y": "2003–2019",
+      "h": {
+       "en": "Synergy: sales, commercial director, rector",
+       "uk": "«Синергія»: продажі, комерційний директор, ректор"
+      },
+      "s": {
+       "en": "Arena forums from 2015: Crocus, Olimpiyskiy, Madison Square Garden; Tony Robbins 2018",
+       "uk": "Арена-форуми з 2015: Crocus, «Олімпійський», Madison Square Garden; Тоні Роббінс 2018"
+      }
+     },
+     {
+      "y": "2019–2021",
+      "h": {
+       "en": "Megacampus online university",
+       "uk": "Онлайн-університет Megacampus"
+      },
+      "s": {
+       "en": "All courses for $35 a month; US parent company; $1.8M revenue claimed for Q1 2020",
+       "uk": "Усі курси за $35 на місяць; американська материнська компанія; заявлено $1,8 млн виручки за 1 кв. 2020"
+      }
+     },
+     {
+      "y": "2021–2023",
+      "h": {
+       "en": "Education social network and creator platform",
+       "uk": "Освітня соцмережа й платформа для авторів"
+      },
+      "s": {
+       "en": "Micro-learning app, course builder for authors; Rostelecom announces 35% (Aug 2023)",
+       "uk": "Застосунок мікро-навчання, конструктор курсів для авторів; Ростелеком оголошує 35% (серп. 2023)"
+      }
+     },
+     {
+      "y": "2023",
+      "h": {
+       "en": "Moscow summits and clubs",
+       "uk": "Московські саміти й клуби"
+      },
+      "s": {
+       "en": "VK Stadium summits (Mar, Jun, Sep), Masshtab club, Dubai infobusiness forum (Oct)",
+       "uk": "Саміти на VK Stadium (бер., черв., вер.), клуб «Масштаб», дубайський форум з інфобізнесу (жовт.)"
+      }
+     },
+     {
+      "y": "2024–2026",
+      "h": {
+       "en": "Dubai arena summit",
+       "uk": "Дубайський арена-саміт"
+      },
+      "s": {
+       "en": "Guinness count 5,206 (Dec 2024); March 2026 date postponed, held 18–22 Nov 2026",
+       "uk": "Підрахунок Guinness 5 206 (груд. 2024); дату березня 2026 перенесено, проведено 18–22 лист. 2026"
+      }
+     },
+     {
+      "y": "2026–",
+      "cur": true,
+      "h": {
+       "en": "Megacampus People membership",
+       "uk": "Членство Megacampus People"
+      },
+      "s": {
+       "en": "Annual packages $100–15,000; Platinum Camp for founders; Dubai 2027 on presale",
+       "uk": "Річні пакети $100–15 000; Platinum Camp для засновників; Dubai 2027 у пресейлі"
+      }
+     }
+    ],
+    "cap": {
+     "en": "Eras as dated in press, registries, offers and the founder's posts · 6 formats, 2003–2026",
+     "uk": "Епохи за датами в пресі, реєстрах, офертах і дописах засновника · 6 форматів, 2003–2026"
+    }
+   }
+  ],
+  "nums": [
+   {
+    "type": "columns",
+    "title": {
+     "en": "OOO Megacampus, filed accounts: revenue and net result by year",
+     "uk": "ТОВ «Мегакампус», подана звітність: виручка й чистий результат за роками"
+    },
+    "sub": {
+     "en": "RUB millions; net losses 2023–2025 combined: 134.3M (our sum)",
+     "uk": "млн руб.; чисті збитки 2023–2025 разом: 134,3 млн (наша сума)"
+    },
+    "years": [
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "rev": [
+     2.1,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     38.7,
+     12.8,
+     94.4,
+     108,
+     54.6
+    ],
+    "net": [
+     1.2,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     16,
+     null,
+     -39.8,
+     -54.2,
+     -40.3
+    ],
+    "l1": {
+     "en": "Revenue",
+     "uk": "Виручка"
+    },
+    "l2": {
+     "en": "Net result",
+     "uk": "Чистий результат"
+    },
+    "l2s": {
+     "en": "green profit, red loss",
+     "uk": "зелене — прибуток, червоне — збиток"
+    },
+    "gap": [
+     1,
+     7
+    ],
+    "gapT": {
+     "en": "2014–2020: no revenue filed",
+     "uk": "2014–2020: виручку не подано"
+    },
+    "cap": {
+     "en": "FNS filings via Saby, ZaChestnyBiznes, Companium, RBC Companies, Checko · revenue line 2110, net result line 2400 · 2022 net result not labelled in the source chart",
+     "uk": "Подання до ФНС через Saby, ZaChestnyBiznes, Companium, RBC Companies, Checko · рядок виручки 2110, чистий результат — рядок 2400 · чистий результат 2022 на джерельній діаграмі не підписано"
+    }
+   },
+   {
+    "type": "hbars",
+    "title": {
+     "en": "Attendance figures for the two Dubai editions, by who reported them",
+     "uk": "Цифри відвідуваності двох дубайських видань за тим, хто їх повідомив"
+    },
+    "max": 13000,
+    "groups": [
+     {
+      "h": {
+       "en": "Dubai 2024 (2–3 Dec)",
+       "uk": "Dubai 2024 (2–3 груд.)"
+      },
+      "rows": [
+       {
+        "l": {
+         "en": "Guinness count, ticketed, 3 Dec",
+         "uk": "Підрахунок Guinness, за квитками, 3 груд."
+        },
+        "v": 5206,
+        "hi": true
+       },
+       {
+        "l": {
+         "en": "UAE delivery lead, all participants",
+         "uk": "Керівник організації в ОАЕ, усі учасники"
+        },
+        "v": 7503
+       },
+       {
+        "l": {
+         "en": "Pre-event marketing",
+         "uk": "Маркетинг до події"
+        },
+        "v": 13000
+       }
+      ]
+     },
+     {
+      "h": {
+       "en": "Dubai 2026 (18–22 Nov)",
+       "uk": "Dubai 2026 (18–22 лист.)"
+      },
+      "rows": [
+       {
+        "l": {
+         "en": "Founder, arena attendance",
+         "uk": "Засновник, арена"
+        },
+        "v": 6200
+       },
+       {
+        "l": {
+         "en": "Founder, five-day participants",
+         "uk": "Засновник, учасники за п’ять днів"
+        },
+        "v": 7840
+       },
+       {
+        "l": {
+         "en": "Entrepreneur Middle East",
+         "uk": "Entrepreneur Middle East"
+        },
+        "v": 8000
+       },
+       {
+        "l": {
+         "en": "Khaleej Times advertorial",
+         "uk": "Рекламний матеріал Khaleej Times"
+        },
+        "v": 12000
+       },
+       {
+        "l": {
+         "en": "Marketing before the event",
+         "uk": "Маркетинг до події"
+        },
+        "v": 13000
+       }
+      ]
+     }
+    ],
+    "cap": {
+     "en": "Red: independent count (Guinness World Records). Grey: company, partner or press figures.",
+     "uk": "Червоний: незалежний підрахунок (Guinness World Records). Сірий: цифри компанії, партнерів або преси."
+    }
+   }
+  ]
+ }
 }
 /*__NEW_REVIEWS_ABOVE__*/
 ];
@@ -7122,19 +9975,54 @@ function cellHtml(c){
 function tableHtml(head,rows,foot){
   return `<div class="tw"><table class="tbl"><thead><tr>${head.map(h=>`<th scope="col">${esc(L(h))}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${cellHtml(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${foot?`<p class="hint">${esc(L(foot))}</p>`:""}`;
 }
+function figHtml(d){
+  const head=`<h3>${esc(L(d.title))}</h3>${d.sub?`<p class="fsub">${esc(L(d.sub))}</p>`:""}`;
+  const cap=d.cap?`<p class="fcap">${esc(L(d.cap))}</p>`:"";
+  if(d.type==="eras"){
+    return `<figure class="fig" style="margin-left:0;margin-right:0">${head}<ul class="eras">${d.items.map(i=>`<li class="${i.cur?"cur":""}"><span class="y">${esc(i.y)}</span><div class="c"><b>${esc(L(i.h))}</b><span>${esc(L(i.s))}</span></div></li>`).join("")}</ul>${cap}</figure>`;
+  }
+  if(d.type==="hbars"){
+    return `<figure class="fig" style="margin-left:0;margin-right:0">${head}${d.groups.map(g=>`<div class="hb-g"><h4>${esc(L(g.h))}</h4>${g.rows.map(r=>`<div class="hb-r"><span>${esc(L(r.l))}</span><span class="hb-t"><span class="hb-b${r.hi?" hi":""}" style="width:${(r.v/d.max*100).toFixed(1)}%"></span></span><b>${r.v.toLocaleString("en-US")}</b></div>`).join("")}</div>`).join("")}${cap}</figure>`;
+  }
+  if(d.type==="columns"){
+    const W=760,x0=64,pw=680,n=d.years.length,st=pw/n,bw=Math.min(28,st*0.55);
+    const rb=170,rh=105,rmax=Math.max(...d.rev.filter(v=>v!=null)); const zb=262,nh=62,nmax=Math.max(...d.net.filter(v=>v!=null).map(Math.abs));
+    let s=`<svg viewBox="0 0 ${W} 372" role="img" aria-label="${esc(L(d.title))}" font-family="IBM Plex Mono,monospace" font-size="11">`;
+    s+=`<text x="0" y="62" font-weight="600" fill="#16130f">${esc(L(d.l1))}</text><text x="0" y="${zb-44}" font-weight="600" fill="#16130f">${esc(L(d.l2))}</text><text x="0" y="${zb-30}" fill="#6b655a" font-size="10">${esc(L(d.l2s))}</text>`;
+    s+=`<line x1="${x0}" x2="${W-8}" y1="${rb}" y2="${rb}" stroke="#16130f" stroke-opacity=".4"/><line x1="${x0}" x2="${W-8}" y1="${zb}" y2="${zb}" stroke="#16130f" stroke-opacity=".4"/>`;
+    d.years.forEach((y,i)=>{
+      const cx=x0+st*i+st/2, rv=d.rev[i], nv=d.net[i];
+      if(rv!=null){const h=rv/rmax*rh;s+=`<rect x="${cx-bw/2}" y="${rb-h}" width="${bw}" height="${Math.max(h,1.5)}" fill="#b9b5a6"/><text x="${cx}" y="${rb-h-5}" text-anchor="middle" fill="#16130f">${rv.toFixed(1)}</text>`;}
+      if(nv!=null){const h=Math.abs(nv)/nmax*nh;const pos=nv>0;s+=`<rect x="${cx-bw/2}" y="${pos?zb-h:zb}" width="${bw}" height="${Math.max(h,1.5)}" fill="${pos?"#4d8a55":"#D93A22"}"/><text x="${cx}" y="${pos?zb-h-5:zb+h+13}" text-anchor="middle" fill="#16130f">${pos?"+":"−"}${Math.abs(nv).toFixed(1)}</text>`;}
+      s+=`<text x="${cx}" y="360" text-anchor="middle" fill="#6b655a">${y}</text>`;
+    });
+    if(d.gap){const a=d.gap[0],b=d.gap[1];s+=`<text x="${x0+st*(a+b+1)/2}" y="${rb-8}" text-anchor="middle" fill="#6b655a" font-style="italic">${esc(L(d.gapT))}</text>`;}
+    s+=`</svg>`;
+    return `<figure class="fig" style="margin-left:0;margin-right:0">${head}<div class="svgw">${s}</div>${cap}</figure>`;
+  }
+  if(d.type==="flow"){
+    const rows=d.rows.map(r=>{
+      if(r.ar){return `<div class="fl-ar c${r.ar.length}">${r.ar.map(a=>`<span>${esc(L(a))}</span>`).join("")}</div>`}
+      return (r.lbl?`<div class="fl-lbl">${esc(L(r.lbl))}</div>`:"")+`<div class="fl-row c${r.cells.length}">${r.cells.map(c=>`<div class="fl-box${c.soft?" soft":""}"><b>${esc(L(c.h))}</b>${(c.l||[]).map(x=>`<span>${esc(L(x))}</span>`).join("")}</div>`).join("")}</div>`;
+    }).join("");
+    return `<figure class="fig flow" style="margin-left:0;margin-right:0">${head}${rows}${cap}</figure>`;
+  }
+  return "";
+}
 function sec(n,id,title,inner){
   return `<section class="sec" id="sec-${id}" data-sec="${id}"><div class="sec-h"><span class="sec-n">${n}</span><h2 class="sec-t">${esc(title)}</h2></div>${inner}</section>`;
 }
 function renderReview(r){
   const idx=REVIEWS.indexOf(r), prev=REVIEWS[idx-1], next=REVIEWS[idx+1];
-  const SECS=[["1","snap",T("s1")],["2","offer",T("sO")],["3","model",T("s2")],["4","nums",T("s3")],["5","core",T("s4")],["6","mkt",T("s5")],["7","unk",T("s6")],["8","app",T("s7")],["9","src",T("s8")]];
-  const snap=`<dl class="dl">${r.snapshot.map(s=>`<div class="r"><dt>${esc(L(s.l))}</dt><dd>${esc(L(s.v))}${s.note?`<span class="note">${esc(L(s.note))}</span>`:""}</dd><div>${evTag(s.tag)}${s.src.length?`<span class="refs">${s.src.join(" ")}</span>`:""}</div></div>`).join("")}</dl>`;
+  const figs=id=>((r.diagrams&&r.diagrams[id])||[]).map(figHtml).join("");
+  const snap0=`<dl class="dl">${r.snapshot.map(s=>`<div class="r"><dt>${esc(L(s.l))}</dt><dd>${esc(L(s.v))}${s.note?`<span class="note">${esc(L(s.note))}</span>`:""}</dd><div>${evTag(s.tag)}${s.src.length?`<span class="refs">${s.src.join(" ")}</span>`:""}</div></div>`).join("")}</dl>`;
+  const snap=snap0+figs("snap");
   const mathBlock=`<div class="math"><h3>${esc(L(r.math.title))}</h3>
     <div class="two"><div><div class="mono" style="margin-bottom:8px;color:var(--mute)">${esc(L(r.math.a.h))}</div><pre>${esc(r.math.a.lines.join("\n"))}</pre></div>
     <div><div class="mono" style="margin-bottom:8px;color:var(--mute)">${esc(L(r.math.b.h))}</div><pre>${esc(r.math.b.lines.join("\n"))}</pre></div></div>
     ${r.math.notes.map(n=>`<p>${esc(L(n))}</p>`).join("")}</div>`;
   const model=`<h3>${esc(T("hStreams"))}</h3>${tableHtml(r.streams.head,r.streams.rows)}<p style="margin-top:14px;font-size:14.5px;color:var(--ink-soft)">${esc(L(r.streams.note))}</p>${mathBlock}`;
-  const nums=tableHtml(r.numbers.head,r.numbers.rows)+`<div class="callout"><h3>${esc(T("hReconcile"))}</h3><ul>${r.reconcile.map(x=>`<li>${esc(L(x))}</li>`).join("")}</ul></div>`;
+  const nums=figs("nums")+tableHtml(r.numbers.head,r.numbers.rows)+`<div class="callout"><h3>${esc(T("hReconcile"))}</h3><ul>${r.reconcile.map(x=>`<li>${esc(L(x))}</li>`).join("")}</ul></div>`;
   const mkt=`<h3>${esc(T("hPosition"))}</h3><p>${esc(L(r.market.position))}</p>
     <h3>${esc(T("hComps"))}</h3>${r.market.comps.length?`<ul class="list">${r.market.comps.map(c=>`<li><span><b>${esc(c.n)}</b><br><span style="font-size:14px;color:var(--mute)">${esc(L(c.note))}</span></span></li>`).join("")}</ul>`:`<p>${esc(T("noComps"))}</p>`}`;
   const coreItem=c=>`<li><span>${esc(L(c.t))}</span><span class="tg">${evTag(c.tag)}${c.src&&c.src.length?`<span class="refs">${c.src.join(" ")}</span>`:""}</span></li>`;
@@ -7143,11 +10031,16 @@ function renderReview(r){
     <h3>${esc(T("hGoals"))}</h3><ul class="list core">${r.core.goals.map(coreItem).join("")}</ul>`;
   const offer=`<h3 style="margin-top:0">${esc(T("hAudience"))}</h3><ul class="list core">${coreItem(r.offer.audience)}</ul>
     <h3>${esc(T("hOffers"))}</h3>${tableHtml(r.offer.head,r.offer.rows,r.offer.note)}
+    ${(r.offer.extra||[]).map(x=>`<h3>${esc(L(x.h))}</h3>${tableHtml(x.head,x.rows,x.foot)}`).join("")}
     <h3>${esc(T("hValue"))}</h3><ul class="list core">${r.offer.value.map(coreItem).join("")}</ul>`;
   const unk=`<ul class="list q">${r.unknowns.map(x=>`<li><span>${esc(L(x))}</span></li>`).join("")}</ul>`;
   const app=r.appendix.map(a=>`<details class="app"><summary>${esc(L(a.title))}</summary><div class="in">${tableHtml(a.head,a.rows,a.foot)}</div></details>`).join("");
+  const hist=r.history?(`<p style="margin-top:0">${esc(L(r.history.intro))}</p>`+figs("hist")+`<h3>${esc(L(r.history.model.title))}</h3>`+tableHtml(r.history.model.head,r.history.model.rows,r.history.model.foot)+
+    `<div class="callout"><h3>${esc(L(r.history.changesTitle))}</h3><ul>${r.history.changes.map(x=>`<li>${esc(L(x))}</li>`).join("")}</ul></div>`+
+    `<details class="app" style="margin-top:26px"><summary>${esc(L(r.history.timeline.title))}</summary><div class="in">${tableHtml(r.history.timeline.head,r.history.timeline.rows,r.history.timeline.foot)}</div></details>`):"";
   const src=`<h3 style="margin-top:0">${esc(T("hSources"))}</h3><ul class="list src" style="border-top:1px solid var(--ink)">${r.sources.map(s=>`<li><span class="id">${s.id}</span><span><span class="t">${s.u?`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`:esc(s.t)}</span><br><span class="u">${esc(L(s.use))}</span></span><span class="ty">${esc(L(s.ty))}</span></li>`).join("")}</ul><p class="hint">${esc(L(r.sourceNote))}</p>
     <h3>${esc(T("hLog"))}</h3><ul class="list log" style="border-top:1px solid var(--ink)">${r.log.map(l=>`<li><span class="d">${esc(fmtDate(l.d))}</span><span>${esc(L(l.t))}</span></li>`).join("")}</ul>`;
+  const SECS=[["snap",T("s1"),snap]].concat(r.history?[["hist",L(r.history.title),hist]]:[]).concat([["offer",T("sO"),offer],["model",T("s2"),model],["nums",T("s3"),nums],["core",T("s4"),core],["mkt",T("s5"),mkt],["unk",T("s6"),unk],["app",T("s7"),app],["src",T("s8"),src]]);
   $("#app").innerHTML=`
   <div class="wrap">
     <div class="crumbs mono"><a href="#archive">← ${esc(T("back"))}</a><span>/</span><button type="button" data-act="catgo" data-v="${r.category}">${esc(catName(r.category))}</button></div>
@@ -7169,17 +10062,9 @@ function renderReview(r){
     </section>
     <div class="doc">
       <nav class="toc" aria-label="${esc(T("onPage"))}"><h2 class="mono">${esc(T("onPage"))}</h2><ol>
-        ${SECS.map(s=>`<li><button type="button" data-act="toc" data-v="${s[1]}"><i>0${s[0]}</i>${esc(s[2])}</button></li>`).join("")}</ol></nav>
+        ${SECS.map((s,i)=>`<li><button type="button" data-act="toc" data-v="${s[0]}"><i>${pad(i+1)}</i>${esc(s[1])}</button></li>`).join("")}</ol></nav>
       <div>
-        ${sec("01","snap",T("s1"),snap)}
-        ${sec("02","offer",T("sO"),offer)}
-        ${sec("03","model",T("s2"),model)}
-        ${sec("04","nums",T("s3"),nums)}
-        ${sec("05","core",T("s4"),core)}
-        ${sec("06","mkt",T("s5"),mkt)}
-        ${sec("07","unk",T("s6"),unk)}
-        ${sec("08","app",T("s7"),app)}
-        ${sec("09","src",T("s8"),src)}
+        ${SECS.map((s,i)=>sec(pad(i+1),s[0],s[1],s[2])).join("")}
         <div class="pn">${prev?`<a href="#${prev.id}">← ${esc(prev.name)}</a>`:`<a href="#archive">← ${esc(T("back"))}</a>`}${next?`<a href="#${next.id}">${esc(next.name)} →</a>`:""}</div>
       </div>
     </div>
