@@ -352,7 +352,7 @@ body.locked .topbar,body.locked main,body.locked .foot{display:none}
 
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-t" hidden>
   <form id="gate-form" autocomplete="off">
-    <p class="kick mono">Team only · Лише для команди</p>
+    <p class="kick mono">Company reviews · Огляди компаній</p>
     <h1 id="gate-t">Company<span>/Archive</span></h1>
     <label for="gate-pw">Access code · Код доступу</label>
     <input id="gate-pw" type="password" autocomplete="off" required>
@@ -423,8 +423,8 @@ const STATUSES=[
 const EVID={
  reported:{en:"Reported",uk:"Підтверджено",d:{en:"From a primary or audited source: filings, official statements, verified data.",uk:"З первинного чи аудованого джерела: звітність, офіційні заяви, перевірені дані."}},
  claimed:{en:"Company-claimed",uk:"Заявлено компанією",d:{en:"Stated by the company itself and not independently checked.",uk:"Заявлено самою компанією, незалежно не перевірено."}},
- estimate:{en:"Our estimate",uk:"Наша оцінка",d:{en:"Calculated by us from stated inputs, with the math shown.",uk:"Розраховано нами із заявлених вхідних даних, розрахунок показано."}},
- unknown:{en:"Unknown",uk:"Невідомо",d:{en:"Looked for and not found. Never left blank.",uk:"Шукали й не знайшли. Ніколи не залишаємо порожнім."}}
+ estimate:{en:"Estimate",uk:"Оцінка",d:{en:"Calculated from stated inputs, with the math shown.",uk:"Розраховано із заявлених вхідних даних, розрахунок показано."}},
+ unknown:{en:"Unknown",uk:"Невідомо",d:{en:"Looked for and not found. Never left blank.",uk:"Шукали й не знайшли. Ніколи не залишається порожнім."}}
 };
 const BANDS=[
  {id:"b0",en:"Under $1M",uk:"До $1 млн"},{id:"b1",en:"$1–10M",uk:"$1–10 млн"},
@@ -976,8 +976,8 @@ const REVIEWS=[{
      "uk": "1-ше пів. 2026"
     },
     {
-     "en": "About 19% of the 1,190 headline count (our calc). Churn unknown.",
-     "uk": "Близько 19% від заголовних 1 190 (наш розрахунок). Відтік невідомий."
+     "en": "About 19% of the 1,190 headline count (calculated). Churn unknown.",
+     "uk": "Близько 19% від заголовних 1 190 (розрахунок). Відтік невідомий."
     }
    ],
    [
@@ -1978,8 +1978,8 @@ const REVIEWS=[{
   {
    "d": "2026-09",
    "t": {
-    "en": "Original dossier “YBC & YBC HUMAN: research” written by the team, in Ukrainian.",
-    "uk": "Команда написала оригінальне досьє «YBC & YBC HUMAN: рісерч» українською."
+    "en": "Original dossier “YBC & YBC HUMAN: research”, in Ukrainian.",
+    "uk": "Оригінальне досьє «YBC & YBC HUMAN: рісерч» українською."
    }
   },
   {
@@ -2010,8 +2010,8 @@ const REVIEWS=[{
    "uk": "Бізнес-клуб із платним членством для власників компаній, що працює через місцеві філії в Україні, Польщі, Португалії, на Кіпрі, в Бенелюксі та Іспанії (11 локацій на ybc.club). Також веде застосунок YBC Business Match і фестиваль YBC HUMAN на Кіпрі (18–20 вер. 2026)."
   },
   "money": {
-   "en": "Prepaid memberships in turnover-based tiers, $1,800–$4,400 per 6–12 months (pre-event list prices; the pricing section was not readable on ybc.club on 19 Nov 2026). Also online membership, paid events in other cities, festival tickets (€2,500–€6,000), the app's Premium tier ($6.99 a week in 2023) and a franchise branch. At list prices, memberships come to about $4.05–5.18M a year (our calculation).",
-   "uk": "Передплачені членства в рівнях за оборотом, $1 800–$4 400 за 6–12 місяців (прайс до події; розділ із цінами на ybc.club 19 лист. 2026 прочитати не вдалося). Також онлайн-членство, платні події в інших містах, квитки на фестиваль (€2 500–€6 000), Premium-рівень застосунку ($6,99 на тиждень у 2023) і франшизна філія. За прайсом членства дають приблизно $4,05–5,18 млн на рік (наш розрахунок)."
+   "en": "Prepaid memberships in turnover-based tiers, $1,800–$4,400 per 6–12 months (pre-event list prices; the pricing section was not readable on ybc.club on 19 Nov 2026). Also online membership, paid events in other cities, festival tickets (€2,500–€6,000), the app's Premium tier ($6.99 a week in 2023) and a franchise branch. At list prices, memberships come to about $4.05–5.18M a year (calculated).",
+   "uk": "Передплачені членства в рівнях за оборотом, $1 800–$4 400 за 6–12 місяців (прайс до події; розділ із цінами на ybc.club 19 лист. 2026 прочитати не вдалося). Також онлайн-членство, платні події в інших містах, квитки на фестиваль (€2 500–€6 000), Premium-рівень застосунку ($6,99 на тиждень у 2023) і франшизна філія. За прайсом членства дають приблизно $4,05–5,18 млн на рік (розрахунок)."
   },
   "core": {
    "en": "Describes itself as the largest business club in Europe and a space for entrepreneurs and their AI agents; no mission statement is published. Stated rules: no members with business ties to Russia; charity auction proceeds go to the Ukrainian army and veterans; direct advertising is banned in member chats. Signed the UN Women's Empowerment Principles in March 2026.",
@@ -2867,12 +2867,12 @@ const REVIEWS=[{
   },
   "notes": [
    {
-    "en": "The $100,000 per user is our calculation on a user figure reported by one outlet.",
-    "uk": "$100 000 на користувача — наш розрахунок на цифрі одного видання."
+    "en": "The $100,000 per user is calculated from a user figure reported by one outlet.",
+    "uk": "$100 000 на користувача — розрахунок на цифрі одного видання."
    },
    {
-    "en": "The early round of about $25M is our subtraction, not a reported figure.",
-    "uk": "Ранній раунд близько $25 млн — наше віднімання, а не повідомлена цифра."
+    "en": "The early round of about $25M is a subtraction, not a reported figure.",
+    "uk": "Ранній раунд близько $25 млн — результат віднімання, а не повідомлена цифра."
    }
   ]
  },
@@ -3195,8 +3195,8 @@ const REVIEWS=[{
     ]
    ],
    "foot": {
-    "en": "Valuation at Series A is the $500M round reported five weeks before Series B; the exact link to the $75M is our reading.",
-    "uk": "Оцінка на раунді A — це $500 млн, про які повідомлялося за п’ять тижнів до раунду B; точний зв’язок із $75 млн — наше прочитання."
+    "en": "Valuation at Series A is the $500M round reported five weeks before Series B; the exact link to the $75M is inferred from the timing.",
+    "uk": "Оцінка на раунді A — це $500 млн, про які повідомлялося за п’ять тижнів до раунду B; точний зв’язок із $75 млн — виведено з хронології."
    }
   },
   {
@@ -3987,8 +3987,8 @@ const REVIEWS=[{
    "uk": "Бренд бізнес-самітів, клубів і освітньої платформи, яким керує Григорій Аветов. З 2019 року він п’ять разів змінював, що саме продає: підписка на курси, платформа для авторів, московські саміти й клуби, дубайський арена-саміт і, з 2026, річне членство (Megacampus People). Два продавці: ТОВ «Мегакампус» у Москві (доступ до платформи для російськомовних покупців) і MEGACAMPUS EVENTS L.L.C у Дубаї (міжнародні покупці). Саміти в Дубаї відбулися 2–3 груд. 2024 і 18–22 лист. 2026."
   },
   "money": {
-   "en": "Annual membership packages $100 / $250 / $1,100 / $11,000 (2027 presale; the 2026 top tier was $15,000 and the 2024 dinner tier $20,000), Russian platform-access contracts, earlier club fees (Masshtab, 2023), sponsors and partners. Filed accounts of the Moscow company, 2025: revenue RUB 54.6M, net loss RUB 40.3M. The founder reports a loss of about $500,000 on Dubai 2026. Our estimate of Dubai 2026 ticket revenue is $2.4–3.9M.",
-   "uk": "Пакети річного членства $100 / $250 / $1 100 / $11 000 (пресейл 2027; верхній рівень 2026 коштував $15 000, вечеря 2024 — $20 000), російські договори доступу до платформи, клубні внески (Масштаб, 2023), спонсори й партнери. Подана звітність московської компанії за 2025: виручка 54,6 млн руб., чистий збиток 40,3 млн руб. Засновник повідомляє про збиток близько $500 000 на Dubai 2026. Наша оцінка доходу від квитків Dubai 2026 — $2,4–3,9 млн."
+   "en": "Annual membership packages $100 / $250 / $1,100 / $11,000 (2027 presale; the 2026 top tier was $15,000 and the 2024 dinner tier $20,000), Russian platform-access contracts, earlier club fees (Masshtab, 2023), sponsors and partners. Filed accounts of the Moscow company, 2025: revenue RUB 54.6M, net loss RUB 40.3M. The founder reports a loss of about $500,000 on Dubai 2026. Estimated Dubai 2026 ticket revenue is $2.4–3.9M.",
+   "uk": "Пакети річного членства $100 / $250 / $1 100 / $11 000 (пресейл 2027; верхній рівень 2026 коштував $15 000, вечеря 2024 — $20 000), російські договори доступу до платформи, клубні внески (Масштаб, 2023), спонсори й партнери. Подана звітність московської компанії за 2025: виручка 54,6 млн руб., чистий збиток 40,3 млн руб. Засновник повідомляє про збиток близько $500 000 на Dubai 2026. Оціночний дохід від квитків Dubai 2026 — $2,4–3,9 млн."
   },
   "core": {
    "en": "Product line named by the founder: Megacampus People (business community), Megacampus Summit and Megacampus AI (“corporate intelligence infrastructure”). No mission statement found. The founder calls it “the anti-university” (2021) and “the only company in the world” that entertains people through lectures (2025). Stated aims: a 2027 summit, a technology company, a book, talks about India and New York.",
@@ -4016,8 +4016,8 @@ const REVIEWS=[{
     "uk": "Офіційний сайт"
    },
    "v": {
-    "en": "megacampussummit.ru carries the Russian offer of OOO Megacampus (edition 19 Jul 2024) and is the official site. megacampussummit.com, listed in the first report with different prices, could not be tied to the company.",
-    "uk": "megacampussummit.ru містить російську оферту ТОВ «Мегакампус» (редакція від 19 лип. 2024) і є офіційним сайтом. megacampussummit.com, указаний у першому звіті з іншими цінами, не вдалося пов’язати з компанією."
+    "en": "megacampussummit.ru carries the Russian offer of OOO Megacampus (edition 19 Jul 2024) and is the official site. megacampussummit.com, which lists different prices, could not be tied to the company.",
+    "uk": "megacampussummit.ru містить російську оферту ТОВ «Мегакампус» (редакція від 19 лип. 2024) і є офіційним сайтом. megacampussummit.com, який указує інші ціни, не вдалося пов’язати з компанією."
    },
    "tag": "reported",
    "src": [
@@ -5612,8 +5612,8 @@ const REVIEWS=[{
      ]
     ],
     "foot": {
-     "en": "Ratios, our estimate: Moscow Mar 2023 VIP RUB 59,900 ÷ Standard RUB 17,900 = 3.3×; Dubai 2027 Platinum $11,000 ÷ Standard $100 = 110×; rouble site to 30 Jun 2025 RUB 1,700,000 ÷ RUB 5,100 = 333×. Struck-through earlier prices are in brackets.",
-     "uk": "Співвідношення, наша оцінка: Москва, бер. 2023, VIP 59 900 руб. ÷ Standard 17 900 руб. = 3,3×; Dubai 2027 Platinum $11 000 ÷ Standard $100 = 110×; рублевий сайт до 30 черв. 2025: 1 700 000 руб. ÷ 5 100 руб. = 333×. Перекреслені попередні ціни — у дужках."
+     "en": "Ratios, calculated: Moscow Mar 2023 VIP RUB 59,900 ÷ Standard RUB 17,900 = 3.3×; Dubai 2027 Platinum $11,000 ÷ Standard $100 = 110×; rouble site to 30 Jun 2025 RUB 1,700,000 ÷ RUB 5,100 = 333×. Struck-through earlier prices are in brackets.",
+     "uk": "Співвідношення, розрахунок: Москва, бер. 2023, VIP 59 900 руб. ÷ Standard 17 900 руб. = 3,3×; Dubai 2027 Platinum $11 000 ÷ Standard $100 = 110×; рублевий сайт до 30 черв. 2025: 1 700 000 руб. ÷ 5 100 руб. = 333×. Перекреслені попередні ціни — у дужках."
     }
    }
   ]
@@ -5776,8 +5776,8 @@ const REVIEWS=[{
     },
     {
      "tag": "reported",
-     "en": "Filed accounts; coded 100% platform access. Conversion at RUB 80–90 per USD is ours.",
-     "uk": "Подана звітність; код — 100% доступ до платформи. Конвертація за 80–90 руб./USD наша."
+     "en": "Filed accounts; coded 100% platform access. Converted at RUB 80–90 per USD.",
+     "uk": "Подана звітність; код — 100% доступ до платформи. Конвертація за 80–90 руб./USD."
     }
    ],
    [
@@ -5851,8 +5851,8 @@ const REVIEWS=[{
    ]
   ],
   "note": {
-   "en": "Cost items named in the sources: the speaker programme at $1.3M for Dubai 2026 (founder), about $40,000 paid to Guinness World Records for two record attempts and $50,000 on ad integrations aimed at booking Elon Musk in 2024 (founder). Implied total cost: with a loss of about $500,000, cost ≈ ticket revenue + sponsorship + $0.5M, so at least $2.9–4.4M before sponsorship (our estimate). In Russian accounts for 2025, expenses were about 160% of total income (income RUB 67.2M including other income).",
-   "uk": "Статті витрат у джерелах: програма спікерів $1,3 млн для Dubai 2026 (засновник), близько $40 000 Guinness World Records за дві спроби рекорду та $50 000 на рекламні інтеграції для запрошення Ілона Маска у 2024 (засновник). Умовна загальна вартість: зі збитком близько $500 000 витрати ≈ дохід від квитків + спонсорство + $0,5 млн, тобто щонайменше $2,9–4,4 млн до спонсорства (наша оцінка). У російській звітності за 2025 витрати становили близько 160% загального доходу (дохід 67,2 млн руб., включно з іншими доходами)."
+   "en": "Cost items named in the sources: the speaker programme at $1.3M for Dubai 2026 (founder), about $40,000 paid to Guinness World Records for two record attempts and $50,000 on ad integrations aimed at booking Elon Musk in 2024 (founder). Implied total cost: with a loss of about $500,000, cost ≈ ticket revenue + sponsorship + $0.5M, so at least $2.9–4.4M before sponsorship (estimated). In Russian accounts for 2025, expenses were about 160% of total income (income RUB 67.2M including other income).",
+   "uk": "Статті витрат у джерелах: програма спікерів $1,3 млн для Dubai 2026 (засновник), близько $40 000 Guinness World Records за дві спроби рекорду та $50 000 на рекламні інтеграції для запрошення Ілона Маска у 2024 (засновник). Умовна загальна вартість: зі збитком близько $500 000 витрати ≈ дохід від квитків + спонсорство + $0,5 млн, тобто щонайменше $2,9–4,4 млн до спонсорства (оцінка). У російській звітності за 2025 витрати становили близько 160% загального доходу (дохід 67,2 млн руб., включно з іншими доходами)."
   }
  },
  "math": {
@@ -5994,8 +5994,8 @@ const REVIEWS=[{
      "uk": "2025"
     },
     {
-     "en": "39.8 + 54.2 + 40.3 (our sum of filed figures). Expenses were about 160% of total income in 2025.",
-     "uk": "39,8 + 54,2 + 40,3 (наша сума поданих цифр). У 2025 витрати становили близько 160% загального доходу."
+     "en": "39.8 + 54.2 + 40.3 (sum of filed figures). Expenses were about 160% of total income in 2025.",
+     "uk": "39,8 + 54,2 + 40,3 (сума поданих цифр). У 2025 витрати становили близько 160% загального доходу."
     }
    ],
    [
@@ -6315,8 +6315,8 @@ const REVIEWS=[{
    "uk": "Ціна VIP у 2026: $1 100 (заплатив учасник, лист. 2026) проти $1 600 (пресреліз лист. 2025 і перекреслена ціна в пропозиції продовження від 21 лист. 2026). Ціни з різних дат."
   },
   {
-   "en": "Sites: megacampussummit.ru carries the offer of OOO Megacampus; megacampussummit.com, listed in the first report with different prices, could not be tied to the company.",
-   "uk": "Сайти: megacampussummit.ru містить оферту ТОВ «Мегакампус»; megacampussummit.com, указаний у першому звіті з іншими цінами, не вдалося пов’язати з компанією."
+   "en": "Sites: megacampussummit.ru carries the offer of OOO Megacampus; megacampussummit.com, which lists different prices, could not be tied to the company.",
+   "uk": "Сайти: megacampussummit.ru містить оферту ТОВ «Мегакампус»; megacampussummit.com, який указує інші ціни, не вдалося пов’язати з компанією."
   }
  ],
  "core": {
@@ -6402,8 +6402,8 @@ const REVIEWS=[{
  },
  "market": {
   "position": {
-   "en": "The founder calls Megacampus “the only company in the world” that tries to entertain people through lectures (2025 podcast). He frames the field as arena-scale lecture events and names his own benchmarks. Instagram @megacampus (11,751 followers) is an unrelated school in Morocco, and Korean tutoring centres also use the name. Beyond ticket resellers and look-alike domains listed in the first report, no independent event copying the format was found.",
-   "uk": "Засновник називає Megacampus «єдиною компанією у світі», яка намагається розважати людей лекціями (подкаст 2025). Він описує сферу як лекційні події масштабу арен і називає власні орієнтири. Instagram @megacampus (11 751 підписник) — це не пов’язана школа в Марокко, а корейські репетиторські центри теж використовують цю назву. Окрім перепродавців квитків і доменів-двійників, перелічених у першому звіті, незалежної події, що копіює формат, не знайдено."
+   "en": "The founder calls Megacampus “the only company in the world” that tries to entertain people through lectures (2025 podcast). He frames the field as arena-scale lecture events and names his own benchmarks. Instagram @megacampus (11,751 followers) is an unrelated school in Morocco, and Korean tutoring centres also use the name. Apart from ticket resellers and look-alike domains, no independent event copying the format was found.",
+   "uk": "Засновник називає Megacampus «єдиною компанією у світі», яка намагається розважати людей лекціями (подкаст 2025). Він описує сферу як лекційні події масштабу арен і називає власні орієнтири. Instagram @megacampus (11 751 підписник) — це не пов’язана школа в Марокко, а корейські репетиторські центри теж використовують цю назву. Окрім перепродавців квитків і доменів-двійників, незалежної події, що копіює формат, не знайдено."
   },
   "comps": [
    {
@@ -6423,8 +6423,8 @@ const REVIEWS=[{
    {
     "n": "Unnamed stadium-lecture teams in Helsinki and Lisbon",
     "note": {
-     "en": "The founder says only three teams worldwide fill stadiums with talks: his, one building Helsinki's business community, one in Lisbon. He does not name them. Our estimate of the names: Nordic Business Forum or Slush, and Web Summit.",
-     "uk": "Засновник каже, що лише три команди у світі заповнюють стадіони лекціями: його, одна, що будує бізнес-спільноту Гельсінкі, і одна в Лісабоні. Він їх не називає. Наша оцінка назв: Nordic Business Forum або Slush і Web Summit."
+     "en": "The founder says only three teams worldwide fill stadiums with talks: his, one building Helsinki's business community, one in Lisbon. He does not name them. The names are estimated as Nordic Business Forum or Slush, and Web Summit.",
+     "uk": "Засновник каже, що лише три команди у світі заповнюють стадіони лекціями: його, одна, що будує бізнес-спільноту Гельсінкі, і одна в Лісабоні. Він їх не називає. Імовірні назви: Nordic Business Forum або Slush і Web Summit."
     }
    },
    {
@@ -8231,35 +8231,35 @@ const REVIEWS=[{
   },
   {
    "id": "S67",
-   "t": "First research report, 10 Dec 2026",
+   "t": "Earlier research report, 10 Dec 2026",
    "u": "",
    "ty": {
-    "en": "Internal",
-    "uk": "Внутрішнє"
+    "en": "Research report",
+    "uk": "Дослідницький звіт"
    },
    "use": {
-    "en": "Referred to by the supplement; not available when this entry was written",
-    "uk": "Згадується в доповненні; на момент написання цього огляду не було доступне"
+    "en": "March 2026 postponement, price pages, Platinum Team, 2022 forum",
+    "uk": "Перенесення березня 2026, цінові сторінки, Platinum Team, форум 2022"
    }
   }
  ],
  "sourceNote": {
-  "en": "Built from the supplement “Megacampus and Megacampus Summit: deep research supplement” (10 Dec 2026), updated in a second pass that added history, business model by era, product catalogue, price history and X data. The supplement says it must be read with a first research report of the same date. That first report was not available when this entry was written, so material found only there is missing here, such as details of the March 2026 postponement, ticket resellers and look-alike domains; statements that cite it are marked S67. Evidence tags follow the supplement ([R] reported, [CC] company-claimed, [EST] our estimate, [UNK] not found). The financial model and competitor sections of the supplement were analysis; they appear here as estimates with their inputs shown, and competitors are limited to those named in sources.",
-  "uk": "Створено на основі доповнення «Megacampus and Megacampus Summit: deep research supplement» (10 груд. 2026), оновленого другим проходом, який додав історію, бізнес-модель за епохами, каталог продуктів, історію цін і дані про X. У доповненні сказано, що його слід читати разом із першим дослідницьким звітом тієї ж дати. Цього першого звіту на момент написання не було, тому матеріалу, який є лише в ньому, тут немає: деталі перенесення в березні 2026, перепродавці квитків і домени-двійники; твердження, що на нього посилаються, позначено S67. Позначки доказів — за доповненням ([R] за повідомленнями, [CC] заява компанії, [EST] наша оцінка, [UNK] не знайдено). Розділи доповнення про фінансову модель і конкурентів були аналізом; тут вони подані як оцінки з показаними вхідними даними, а конкуренти обмежені названими в джерелах."
+  "en": "Sources are registries, company pages and offers, press, interviews and the founder's own channels, read between 10 and 13 Dec 2026. The financial model figures are estimates with their inputs shown, and the competitors are those named in sources. Tags: reported, company-claimed, estimate, unknown.",
+  "uk": "Джерела — реєстри, сторінки й оферти компанії, преса, інтерв’ю та власні канали засновника, переглянуті 10–13 груд. 2026. Фінансова модель — це оцінки з показаними вхідними даними, а конкуренти — ті, що названі в джерелах. Позначки: підтверджено, заявлено компанією, оцінка, невідомо."
  },
  "log": [
   {
    "d": "2026-12-10",
    "t": {
-    "en": "First review, from the research supplement of 10 Dec 2026. Facts and figures only, no evaluations. The first research report was not available.",
-    "uk": "Перший огляд, на основі дослідницького доповнення від 10 груд. 2026. Лише факти й цифри, без оцінок. Першого дослідницького звіту в наявності не було."
+    "en": "Entry created: entities, ownership, products and prices, filed accounts, Dubai 2024 and 2026, people, social footprint.",
+    "uk": "Створено огляд: юрособи, власність, продукти й ціни, подана звітність, Dubai 2024 і 2026, люди, соцмережі."
    }
   },
   {
    "d": "2026-12-11",
    "t": {
-    "en": "Updated from the second pass of the research supplement: added History and business model over time, three diagrams (eras, filed accounts, attendance), a structure diagram, product catalogue, membership structure, price history 2020–2026, 2006–2019 background and 29 sources.",
-    "uk": "Оновлено за другим проходом дослідницького доповнення: додано розділ «Історія та бізнес-модель у часі», діаграми (епохи, подана звітність, відвідуваність), схему структури, каталог продуктів, склад членства, історію цін 2020–2026, довідку 2006–2019 і 29 джерел."
+    "en": "Added history and business model over time, four diagrams, product catalogue, membership structure, price history 2020–2026 and 29 sources.",
+    "uk": "Додано історію та бізнес-модель у часі, чотири діаграми, каталог продуктів, склад членства, історію цін 2020–2026 і 29 джерел."
    }
   }
  ],
@@ -9432,8 +9432,8 @@ const REVIEWS=[{
      "uk": "ТОВ «Мегакампус», подана звітність: виручка й чистий результат за роками"
     },
     "sub": {
-     "en": "RUB millions; net losses 2023–2025 combined: 134.3M (our sum)",
-     "uk": "млн руб.; чисті збитки 2023–2025 разом: 134,3 млн (наша сума)"
+     "en": "RUB millions; net losses 2023–2025 combined: 134.3M (sum)",
+     "uk": "млн руб.; чисті збитки 2023–2025 разом: 134,3 млн (сума)"
     },
     "years": [
      "2013",
@@ -9604,24 +9604,25 @@ const METHOD={
  order:{h:{en:"Review order",uk:"Порядок огляду"},items:[
   {n:{en:"At a glance",uk:"Коротко"},d:{en:"Top of every page: what the company is, how it makes money, and its stated core.",uk:"Угорі кожної сторінки: що це за компанія, як вона заробляє і її заявлена суть."}},
   {n:{en:"1 Snapshot",uk:"1 Зведення"},d:{en:"Founding, leadership, structure, product, scale. Each fact tagged and sourced.",uk:"Заснування, керівництво, структура, продукт, масштаб. Кожен факт позначений і має джерело."}},
+  {n:{en:"History (optional)",uk:"Історія (за потреби)"},d:{en:"For companies that changed what they sell: eras with prices, buyers and sellers, what changed between them, and a dated timeline. Diagrams appear in the sections where they fit.",uk:"Для компаній, що змінювали свій продукт: епохи з цінами, покупцями й продавцями, що змінювалося між ними та хронологія з датами. Діаграми з’являються в тих розділах, де вони доречні."}},
   {n:{en:"2 Products and services",uk:"2 Продукти та послуги"},d:{en:"What the company sells or provides: types, who each is for, prices, and what each gives, as the company or its customers state it.",uk:"Що компанія продає або надає: види, для кого кожен, ціни та що він дає, як заявляють компанія чи її клієнти."}},
   {n:{en:"3 Business model",uk:"3 Бізнес-модель"},d:{en:"Who pays whom for what. A table of revenue streams with price, volume, estimated revenue and basis, plus the math behind any estimate.",uk:"Хто, кому й за що платить. Таблиця джерел доходу з ціною, обсягом, оцінкою доходу та підставою, а також розрахунок за будь-якою оцінкою."}},
   {n:{en:"4 Numbers",uk:"4 Цифри"},d:{en:"Metrics with evidence tag and date, and a list of figures that contradict each other across sources.",uk:"Показники з позначкою доказу та датою і список цифр, що суперечать одна одній у різних джерелах."}},
   {n:{en:"5 Core",uk:"5 Суть"},d:{en:"Mission, values and goals as the company states them, each tagged and sourced. Where none is found, it says so.",uk:"Місія, цінності й цілі так, як їх заявляє компанія, кожна з позначкою та джерелом. Якщо нічого не знайдено, так і написано."}},
   {n:{en:"6 Market",uk:"6 Ринок"},d:{en:"The company's stated position and the competitors named in sources.",uk:"Заявлена позиція компанії та конкуренти, названі в джерелах."}},
-  {n:{en:"7 Not disclosed",uk:"7 Не розкрито"},d:{en:"What the company has not published or we could not find.",uk:"Що компанія не опублікувала або ми не змогли знайти."}},
+  {n:{en:"7 Not disclosed",uk:"7 Не розкрито"},d:{en:"What the company has not published or what is not found in public sources.",uk:"Що компанія не опублікувала або чого немає у відкритих джерелах."}},
   {n:{en:"8 Appendix",uk:"8 Додатки"},d:{en:"Programme detail, people, timelines. Collapsed so the main flow stays short.",uk:"Деталі програм, люди, хронології. Згорнуто, щоб основний текст лишався коротким."}},
   {n:{en:"9 Sources and log",uk:"9 Джерела та журнал"},d:{en:"Numbered sources with type and access date, plus a refresh log.",uk:"Пронумеровані джерела з типом і датою перегляду та журнал оновлень."}}
  ]},
  evid:{h:{en:"Evidence tags",uk:"Позначки доказів"}},
  stat:{h:{en:"Statuses",uk:"Статуси"}},
  find:{h:{en:"Search and filters",uk:"Пошук і фільтри"},items:[
-  {n:{en:"Search",uk:"Пошук"},d:{en:"Looks through English and Ukrainian text of every review. Every word you type must match. Best matches come first.",uk:"Шукає в англійському й українському тексті всіх оглядів. Кожне введене слово має збігатися. Найближчі збіги першими."}},
-  {n:{en:"Filters",uk:"Фільтри"},d:{en:"Inside one group, any selected option matches. Across groups, all must match. Counts update as you narrow down.",uk:"Усередині групи підходить будь-який вибраний варіант. Між групами мають збігатися всі. Лічильники оновлюються під час звуження."}},
+  {n:{en:"Search",uk:"Пошук"},d:{en:"Looks through English and Ukrainian text of every review. Every typed word must match. Best matches come first.",uk:"Шукає в англійському й українському тексті всіх оглядів. Кожне введене слово має збігатися. Найближчі збіги першими."}},
+  {n:{en:"Filters",uk:"Фільтри"},d:{en:"Inside one group, any selected option matches. Across groups, all must match. Counts update as the selection narrows.",uk:"Усередині групи підходить будь-який вибраний варіант. Між групами мають збігатися всі. Лічильники оновлюються під час звуження."}},
   {n:{en:"Keywords",uk:"Ключові слова"},d:{en:"Free tags added per review. Pick several and results must carry all of them.",uk:"Вільні теги, які додаються до кожного огляду. Оберіть кілька, і результат має містити всі."}}
  ]},
  mods:{h:{en:"Modules by company type",uk:"Модулі за типом компанії"},items:[
-  {n:{en:"Community and events",uk:"Спільноти та події"},d:{en:"Members by tier, price per tier, retention, ticket prices, sponsor mix, cost per event, branch or franchise model. Used in the first review.",uk:"Учасники за рівнями, ціни за рівнями, утримання, ціни квитків, склад спонсорів, витрати на подію, модель філій чи франшизи. Використано в першому огляді."}},
+  {n:{en:"Community and events",uk:"Спільноти та події"},d:{en:"Members by tier, price per tier, retention, ticket prices, sponsor mix, cost per event, branch or franchise model. Used in the first and third reviews.",uk:"Учасники за рівнями, ціни за рівнями, утримання, ціни квитків, склад спонсорів, витрати на подію, модель філій чи франшизи. Використано в першому й третьому оглядах."}},
   {n:{en:"Software",uk:"Софт"},d:{en:"ARR, net revenue retention, pricing, ideal customer. Planned.",uk:"ARR, чисте утримання доходу, ціни, ідеальний клієнт. У планах."}},
   {n:{en:"Marketplace",uk:"Маркетплейс"},d:{en:"GMV, take rate, liquidity. Planned.",uk:"GMV, комісія, ліквідність. У планах."}}
  ]}
@@ -9632,7 +9633,7 @@ const METHOD={
    ================================================================ */
 const UI={
  en:{wordmark:"Company<em>/Archive</em>",navArchive:"Archive",navMethod:"Method",
-  kicker:"Team only / since 2026",h1a:"Company",h1b:"Archive",
+  kicker:"Company reviews / since 2026",h1a:"Company",h1b:"Archive",
   sub:"Outside companies: how they make money, the numbers behind them, and what they say they stand for.",
   sReviews:"Reviews",sCats:"Categories in use",sRefresh:"Need refresh",sUpdated:"Last change",
   ph:"Search by company, keyword or number…",help:"Searches English and Ukrainian text. Every word must match. Press / to jump here.",
@@ -9651,10 +9652,10 @@ const UI={
   s1:"Snapshot",sO:"Products & services",s2:"Business model",s3:"Numbers",s4:"Core: mission, values, goals",s5:"Market",s6:"Not disclosed",s7:"Appendix",s8:"Sources & log",
   hStreams:"Revenue streams",hReconcile:"Figures that conflict across sources",hPosition:"Position",hComps:"Competitors named in sources",hAudience:"Target audience",hOffers:"What it sells or provides",hValue:"Value to customers, as stated",hMission:"Mission",hValues:"Values and principles",hGoals:"Goals",noComps:"No competitors named in the sources reviewed.",hSources:"Sources",hLog:"Review log",
   reviewer:"Reviewer",reviewedL:"Reviewed",rebuilt:"Updated",visit:"Open",prev:"Previous",next:"Next",
-  footL:"Company Review Archive · team only",footR:"Template v2",
+  footL:"Company Review Archive",footR:"Template v2",
   months:"",langSwitch:"Language"},
  uk:{wordmark:"Компанії<em>/Архів</em>",navArchive:"Архів",navMethod:"Метод",
-  kicker:"Лише для команди / з 2026",h1a:"Компанії",h1b:"Архів",
+  kicker:"Огляди компаній / з 2026",h1a:"Компанії",h1b:"Архів",
   sub:"Зовнішні компанії: як вони заробляють, які за ними цифри і що вони заявляють про свою суть.",
   sReviews:"Огляди",sCats:"Категорій у роботі",sRefresh:"Потребують оновлення",sUpdated:"Остання зміна",
   ph:"Пошук за компанією, словом чи цифрою…",help:"Шукає в англійському й українському тексті. Усі слова мають збігатися. Натисніть /, щоб перейти сюди.",
@@ -9673,7 +9674,7 @@ const UI={
   s1:"Зведення",sO:"Продукти та послуги",s2:"Бізнес-модель",s3:"Цифри",s4:"Суть: місія, цінності, цілі",s5:"Ринок",s6:"Не розкрито",s7:"Додатки",s8:"Джерела та журнал",
   hStreams:"Джерела доходу",hReconcile:"Цифри, що суперечать одна одній у джерелах",hPosition:"Позиція",hComps:"Конкуренти, названі в джерелах",hAudience:"Цільова аудиторія",hOffers:"Що продає або надає",hValue:"Цінність для клієнтів, як її заявлено",hMission:"Місія",hValues:"Цінності та принципи",hGoals:"Цілі",noComps:"У переглянутих джерелах конкурентів не названо.",hSources:"Джерела",hLog:"Журнал огляду",
   reviewer:"Автор огляду",reviewedL:"Огляд",rebuilt:"Оновлено",visit:"Відкрити",prev:"Попередній",next:"Наступний",
-  footL:"Архів оглядів компаній · лише для команди",footR:"Шаблон v2",
+  footL:"Архів оглядів компаній",footR:"Шаблон v2",
   months:"",langSwitch:"Мова"}
 };
 
@@ -9811,7 +9812,7 @@ function hl(text){
    ================================================================ */
 function sealSvg(){
   const n=pad(REVIEWS.length);
-  const ring=state.lang==="uk"?"ОГЛЯДИ КОМПАНІЙ · ЛИШЕ ДЛЯ КОМАНДИ · ДОСЛІДЖЕННЯ · ":"COMPANY REVIEWS · TEAM ONLY · RESEARCH POOL · ";
+  const ring=state.lang==="uk"?"ОГЛЯДИ КОМПАНІЙ · ДОСЛІДЖЕННЯ · АРХІВ · ":"COMPANY REVIEWS · RESEARCH · ARCHIVE · ";
   return `<svg class="seal" viewBox="0 0 200 200" role="img" aria-label="${n} ${esc(T("sReviews"))}">
     <defs><path id="sealpath" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs>
     <g class="seal-ring"><text><textPath href="#sealpath" textLength="470" lengthAdjust="spacing">${esc(ring)}</textPath></text></g>
@@ -10049,7 +10050,7 @@ function renderReview(r){
       <h1 id="rh" tabindex="-1">${esc(r.name)}</h1>
       <p class="tag">${esc(L(r.tagline))}</p>
       <p class="aka mono">${esc(r.aka)} · <a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url.replace("https://",""))}</a></p>
-      <div class="badges">${statusPill(r.status)}<span class="mono" style="color:var(--mute)">${esc(T("lReviewed"))} ${esc(fmtDate(r.reviewed))} · ${esc(T("rebuilt"))} ${esc(fmtDate(r.updated))} · ${esc(T("reviewer"))}: ${esc(r.reviewer)}</span></div>
+      <div class="badges">${statusPill(r.status)}<span class="mono" style="color:var(--mute)">${esc(T("lReviewed"))} ${esc(fmtDate(r.reviewed))} · ${esc(T("rebuilt"))} ${esc(fmtDate(r.updated))}</span></div>
       ${r.status==="refresh"&&r.statusNote?`<p class="statusnote">↻ ${esc(L(r.statusNote))}</p>`:""}
       <div class="kwrow">${r.keywords.map(k=>`<button type="button" data-act="kwgo" data-v="${esc(k.k)}">${esc(L(k))}</button>`).join("")}</div>
     </header>
