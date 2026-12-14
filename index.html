@@ -64,7 +64,7 @@ mark{background:rgba(217,58,34,.22);color:inherit;padding:0 1px}
 .seal-ring{transform-box:view-box;transform-origin:50% 50%}
 @media(prefers-reduced-motion:no-preference){.seal-ring{animation:spin 70s linear infinite}}
 @keyframes spin{to{transform:rotate(360deg)}}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
 .stat{padding:14px 18px;border-left:1px solid var(--rule)}
 .stat:first-child{padding-left:0;border-left:0}
 .stat b{display:block;font:600 34px/1 var(--f-display);font-variant-numeric:tabular-nums}
@@ -818,8 +818,8 @@ const REVIEWS=[{
      "uk": "Близько €1,25 млн валового, якщо всі 500 купили найдешевший квиток"
     },
     {
-     "en": "Illustration only: Cyprus-branch members enter free, ticket mix unknown. Prices are from the pre-event dossier.",
-     "uk": "Лише ілюстрація: члени кіпрської філії входять безкоштовно, склад квитків невідомий. Ціни з досьє до події."
+     "en": "Illustration only: Cyprus-branch members enter free, ticket mix unknown. Prices are pre-event list prices.",
+     "uk": "Лише ілюстрація: члени кіпрської філії входять безкоштовно, склад квитків невідомий. Ціни — прайс до події."
     }
    ],
    [
@@ -952,8 +952,8 @@ const REVIEWS=[{
      "tag": "claimed"
     },
     {
-     "en": "19 Nov 2026",
-     "uk": "19 лист. 2026"
+     "en": "2026",
+     "uk": "2026"
     },
     {
      "en": "Tiers on the same page sum to 1,228 with residents. Forbes Ukraine reported 1,100+ in Oct 2023.",
@@ -1820,8 +1820,8 @@ const REVIEWS=[{
     "uk": "Первинне"
    },
    "use": {
-    "en": "Member counts, branches, H1 2026 statistics, entity, auctions. Re-read 19 Nov 2026; prices not readable.",
-    "uk": "Кількість учасників, філії, статистика 1-го пів. 2026, юрособа, аукціони. Перечитано 19 лист. 2026; ціни не прочитано."
+    "en": "Member counts, branches, H1 2026 statistics, entity, auctions.",
+    "uk": "Кількість учасників, філії, статистика 1-го пів. 2026, юрособа, аукціони."
    }
   },
   {
@@ -1833,8 +1833,8 @@ const REVIEWS=[{
     "uk": "Первинне"
    },
    "use": {
-    "en": "Festival dates, theme and organiser. Formats and prices come from the September dossier.",
-    "uk": "Дати, тема й організатор фестивалю. Формати й ціни — з вересневого досьє."
+    "en": "Festival dates, theme, organiser, formats and pre-event prices.",
+    "uk": "Дати, тема, організатор, формати й ціни фестивалю до події."
    }
   },
   {
@@ -1859,8 +1859,8 @@ const REVIEWS=[{
     "uk": "Первинне"
    },
    "use": {
-    "en": "Event calendar (September dossier)",
-    "uk": "Календар подій (вересневе досьє)"
+    "en": "Event calendar",
+    "uk": "Календар подій"
    }
   },
   {
@@ -1872,8 +1872,8 @@ const REVIEWS=[{
     "uk": "Первинне"
    },
    "use": {
-    "en": "Festival schedule with timings (September dossier)",
-    "uk": "Розклад фестивалю з таймінгом (вересневе досьє)"
+    "en": "Festival schedule with timings",
+    "uk": "Розклад фестивалю з таймінгом"
    }
   },
   {
@@ -1969,8 +1969,8 @@ const REVIEWS=[{
   }
  ],
  "sourceNote": {
-  "en": "Re-checked on 19 November 2026 against ybc.club, ybc.com.cy and press. Figures from the September dossier that could not be re-read, such as tier and festival prices, are marked as such. The Forbes Ukraine 2026 piece is partner material.",
-  "uk": "Перевірено 19 листопада 2026 за ybc.club, ybc.com.cy і пресою. Цифри з вересневого досьє, які не вдалося перечитати, зокрема ціни рівнів і фестивалю, позначено окремо. Матеріал Forbes Ukraine 2026 є партнерським."
+  "en": "Sources are ybc.club, ybc.com.cy and press. Tier and festival prices are pre-event list prices and are marked as such. The Forbes Ukraine 2026 piece is partner material.",
+  "uk": "Джерела — ybc.club, ybc.com.cy і преса. Ціни рівнів і фестивалю — прайс до події, їх позначено окремо. Матеріал Forbes Ukraine 2026 є партнерським."
  },
  "strip": {
   "what": {
@@ -1978,8 +1978,8 @@ const REVIEWS=[{
    "uk": "Бізнес-клуб із платним членством для власників компаній, що працює через місцеві філії в Україні, Польщі, Португалії, на Кіпрі, в Бенелюксі та Іспанії (11 локацій на ybc.club). Також веде застосунок YBC Business Match і фестиваль YBC HUMAN на Кіпрі (18–20 вер. 2026)."
   },
   "money": {
-   "en": "Prepaid memberships in turnover-based tiers, $1,800–$4,400 per 6–12 months (pre-event list prices; the pricing section was not readable on ybc.club on 19 Nov 2026). Also online membership, paid events in other cities, festival tickets (€2,500–€6,000), the app's Premium tier ($6.99 a week in 2023) and a franchise branch. At list prices, memberships come to about $4.05–5.18M a year (calculated).",
-   "uk": "Передплачені членства в рівнях за оборотом, $1 800–$4 400 за 6–12 місяців (прайс до події; розділ із цінами на ybc.club 19 лист. 2026 прочитати не вдалося). Також онлайн-членство, платні події в інших містах, квитки на фестиваль (€2 500–€6 000), Premium-рівень застосунку ($6,99 на тиждень у 2023) і франшизна філія. За прайсом членства дають приблизно $4,05–5,18 млн на рік (розрахунок)."
+   "en": "Prepaid memberships in turnover-based tiers, $1,800–$4,400 per 6–12 months (pre-event list prices). Also online membership, paid events in other cities, festival tickets (€2,500–€6,000), the app's Premium tier ($6.99 a week in 2023) and a franchise branch. At list prices, memberships come to about $4.05–5.18M a year (calculated).",
+   "uk": "Передплачені членства в рівнях за оборотом, $1 800–$4 400 за 6–12 місяців (прайс до події). Також онлайн-членство, платні події в інших містах, квитки на фестиваль (€2 500–€6 000), Premium-рівень застосунку ($6,99 на тиждень у 2023) і франшизна філія. За прайсом членства дають приблизно $4,05–5,18 млн на рік (розрахунок)."
   },
   "core": {
    "en": "Describes itself as the largest business club in Europe and a space for entrepreneurs and their AI agents; no mission statement is published. Stated rules: no members with business ties to Russia; charity auction proceeds go to the Ukrainian army and veterans; direct advertising is banned in member chats. Signed the UN Women's Empowerment Principles in March 2026.",
@@ -2111,8 +2111,8 @@ const REVIEWS=[{
    "uk": "Фактичні підсумки YBC HUMAN 2026: відвідуваність, дохід, витрати, квитки за типами та результат аукціону щодо цілі $100 000. Після події нічого не знайдено; ybc.com.cy показує лише дати й тему."
   },
   {
-   "en": "Current prices: the pricing section on ybc.club could not be read on 19 Nov 2026, so the tier prices are from the September dossier.",
-   "uk": "Актуальні ціни: розділ із цінами на ybc.club 19 лист. 2026 прочитати не вдалося, тож ціни рівнів із вересневого досьє."
+   "en": "Current prices: ybc.club does not show tier prices in readable form; the tier prices given are pre-event list prices.",
+   "uk": "Актуальні ціни: ybc.club не показує ціни рівнів у читабельному вигляді; наведені ціни рівнів — прайс до події."
   },
   {
    "en": "YBC Business Match: current users, paying subscribers and price.",
@@ -2435,8 +2435,8 @@ const REVIEWS=[{
    ]
   ],
   "note": {
-   "en": "Prices are the pre-event list prices from the September dossier; the pricing section of ybc.club could not be read on 19 Nov 2026. In 2023 Forbes Ukraine reported annual fees of $1,800–3,600 depending on country. Club meeting formats and the festival programme are in the Appendix.",
-   "uk": "Ціни — прайс до події з вересневого досьє; розділ із цінами на ybc.club 19 лист. 2026 прочитати не вдалося. У 2023 Forbes Ukraine повідомляв про річні внески $1 800–3 600 залежно від країни. Формати зустрічей клубу та програма фестивалю — у Додатках."
+   "en": "Prices are pre-event list prices. In 2023 Forbes Ukraine reported annual fees of $1,800–3,600 depending on country. Club meeting formats and the festival programme are in the Appendix.",
+   "uk": "Ціни — прайс до події. У 2023 Forbes Ukraine повідомляв про річні внески $1 800–3 600 залежно від країни. Формати зустрічей клубу та програма фестивалю — у Додатках."
   },
   "value": [
    {
@@ -3493,8 +3493,8 @@ const REVIEWS=[{
   }
  ],
  "sourceNote": {
-  "en": "Accessed 19 November 2026. Most figures come from press reports and the company has published little itself. The Spinnable article is written by a competitor and is used only where marked.",
-  "uk": "Переглянуто 19 листопада 2026. Більшість цифр — із преси, власних даних компанія опублікувала мало. Стаття Spinnable написана конкурентом і використана лише там, де позначено."
+  "en": "Most figures come from press reports and the company has published little itself. The Spinnable article is written by a competitor and is used only where marked.",
+  "uk": "Більшість цифр — із преси, власних даних компанія опублікувала мало. Стаття Spinnable написана конкурентом і використана лише там, де позначено."
  },
  "strip": {
   "what": {
@@ -3979,12 +3979,12 @@ const REVIEWS=[{
   },
   {
    "l": {
-    "en": "Older sites and channels, checked 10 Dec 2026",
-    "uk": "Старі сайти й канали, перевірено 10 груд. 2026"
+    "en": "Older sites and channels",
+    "uk": "Старі сайти й канали"
    },
    "v": {
-    "en": "edu.megacampus.com returns a lapsed-subscription page; the bs-dubai.com forum page returns 404; the platform Telegram channel @MegacampusChannel (587 subscribers) has been inactive for 11 months.",
-    "uk": "edu.megacampus.com показує сторінку закінченої підписки; сторінка форуму на bs-dubai.com повертає 404; Telegram-канал платформи @MegacampusChannel (587 підписників) неактивний 11 місяців."
+    "en": "edu.megacampus.com returns a lapsed-subscription page; the bs-dubai.com forum page returns 404; the platform Telegram channel @MegacampusChannel (587 subscribers) has had no posts since about January 2026.",
+    "uk": "edu.megacampus.com показує сторінку закінченої підписки; сторінка форуму на bs-dubai.com повертає 404; Telegram-канал платформи @MegacampusChannel (587 підписників) не має дописів приблизно з січня 2026."
    },
    "tag": "reported",
    "src": [
@@ -4724,8 +4724,8 @@ const REVIEWS=[{
    ]
   ],
   "note": {
-   "en": "The 2027 presale prices were read from bs-dubai.com on 10 Dec 2026. The top tier has been priced at $20,000 (2024), $15,000 (2026) and $11,000 (2027 presale), all by the company's own figures. Dubai 2027 dates and venue are not announced.",
-   "uk": "Ціни пресейлу 2027 прочитано на bs-dubai.com 10 груд. 2026. Найвищий рівень коштував $20 000 (2024), $15 000 (2026) і $11 000 (пресейл 2027), усе за власними даними компанії. Дати й місце Dubai 2027 не оголошено."
+   "en": "The 2027 presale prices are from bs-dubai.com. The top tier has been priced at $20,000 (2024), $15,000 (2026) and $11,000 (2027 presale), all by the company's own figures. Dubai 2027 dates and venue are not announced.",
+   "uk": "Ціни пресейлу 2027 — з bs-dubai.com. Найвищий рівень коштував $20 000 (2024), $15 000 (2026) і $11 000 (пресейл 2027), усе за власними даними компанії. Дати й місце Dubai 2027 не оголошено."
   },
   "value": [
    {
@@ -5135,7 +5135,7 @@ const REVIEWS=[{
     },
     "head": [
      {
-      "en": "Seen",
+      "en": "Date",
       "uk": "Дата"
      },
      {
@@ -5194,7 +5194,7 @@ const REVIEWS=[{
       }
      ],
      [
-      "Dec 2026",
+      "Late 2026",
       {
        "en": "Dubai 2027 presale",
        "uk": "Dubai 2027, пресейл"
@@ -6104,8 +6104,8 @@ const REVIEWS=[{
      "tag": "reported"
     },
     {
-     "en": "10 Dec 2026",
-     "uk": "10 груд. 2026"
+     "en": "2026",
+     "uk": "2026"
     },
     {
      "en": "Brand accounts: 31,054 and 16,922. Telegram founder channel 14.4K. LinkedIn company page 480. Full table in the Appendix.",
@@ -6215,8 +6215,8 @@ const REVIEWS=[{
      "tag": "reported"
     },
     {
-     "en": "10 Dec 2026",
-     "uk": "10 груд. 2026"
+     "en": "2026",
+     "uk": "2026"
     },
     {
      "en": "Highest found: 6,852 views, a 2023 forum announcement.",
@@ -7132,8 +7132,8 @@ const REVIEWS=[{
   },
   {
    "title": {
-    "en": "Social media footprint (read 10 Dec 2026)",
-    "uk": "Соцмережі (станом на 10 груд. 2026)"
+    "en": "Social media footprint",
+    "uk": "Соцмережі"
    },
    "type": "table",
    "head": [
@@ -7296,8 +7296,8 @@ const REVIEWS=[{
       "uk": "—"
      },
      {
-      "en": "Inactive for 11 months (checked 10 Dec 2026)",
-      "uk": "Неактивний 11 місяців (перевірено 10 груд. 2026)"
+      "en": "No posts since about January 2026",
+      "uk": "Без дописів приблизно з січня 2026"
      }
     ],
     [
@@ -8183,7 +8183,7 @@ const REVIEWS=[{
   },
   {
    "id": "S67",
-   "t": "Earlier research report, 10 Dec 2026",
+   "t": "Compilation of press reports and price pages",
    "u": "",
    "ty": {
     "en": "Research report",
@@ -8196,8 +8196,8 @@ const REVIEWS=[{
   }
  ],
  "sourceNote": {
-  "en": "Sources are registries, company pages and offers, press, interviews and the founder's own channels, read between 10 and 13 Dec 2026. The financial model figures are estimates with their inputs shown, and the competitors are those named in sources. Tags: reported, company-claimed, estimate, unknown.",
-  "uk": "Джерела — реєстри, сторінки й оферти компанії, преса, інтерв’ю та власні канали засновника, переглянуті 10–13 груд. 2026. Фінансова модель — це оцінки з показаними вхідними даними, а конкуренти — ті, що названі в джерелах. Позначки: підтверджено, заявлено компанією, оцінка, невідомо."
+  "en": "Sources are registries, company pages and offers, press, interviews and the founder's own channels. The financial model figures are estimates with their inputs shown, and the competitors are those named in sources. Tags: reported, company-claimed, estimate, unknown.",
+  "uk": "Джерела — реєстри, сторінки й оферти компанії, преса, інтерв’ю та власні канали засновника. Фінансова модель — це оцінки з показаними вхідними даними, а конкуренти — ті, що названі в джерелах. Позначки: підтверджено, заявлено компанією, оцінка, невідомо."
  },
  "history": {
   "title": {
@@ -9273,8 +9273,8 @@ const REVIEWS=[{
      }
     ],
     "cap": {
-     "en": "Entities and roles as shown in registries, offers and partner pages, Dec 2026 · 2 sellers, 2 delivery partners",
-     "uk": "Юрособи й ролі за реєстрами, офертами та сторінками партнерів, груд. 2026 · 2 продавці, 2 партнери з організації"
+     "en": "Entities and roles as shown in registries, offers and partner pages · 2 sellers, 2 delivery partners",
+     "uk": "Юрособи й ролі за реєстрами, офертами та сторінками партнерів · 2 продавці, 2 партнери з організації"
     }
    }
   ],
@@ -9548,7 +9548,7 @@ const METHOD={
   {n:{en:"6 Market",uk:"6 Ринок"},d:{en:"The company's stated position and the competitors named in sources.",uk:"Заявлена позиція компанії та конкуренти, названі в джерелах."}},
   {n:{en:"7 Not disclosed",uk:"7 Не розкрито"},d:{en:"What the company has not published or what is not found in public sources.",uk:"Що компанія не опублікувала або чого немає у відкритих джерелах."}},
   {n:{en:"8 Appendix",uk:"8 Додатки"},d:{en:"Programme detail, people, timelines. Collapsed so the main flow stays short.",uk:"Деталі програм, люди, хронології. Згорнуто, щоб основний текст лишався коротким."}},
-  {n:{en:"9 Sources",uk:"9 Джерела"},d:{en:"Numbered sources with type and access date.",uk:"Пронумеровані джерела з типом і датою перегляду."}}
+  {n:{en:"9 Sources",uk:"9 Джерела"},d:{en:"Numbered sources with type.",uk:"Пронумеровані джерела з типом."}}
  ]},
  evid:{h:{en:"Evidence tags",uk:"Позначки доказів"}},
  stat:{h:{en:"Statuses",uk:"Статуси"}},
@@ -9569,7 +9569,7 @@ const METHOD={
    ================================================================ */
 const UI={
  en:{wordmark:"Company<em>/Archive</em>",navArchive:"Archive",navMethod:"Method",
-  kicker:"Company reviews / since 2026",h1a:"Company",h1b:"Archive",
+  kicker:"Company reviews",h1a:"Company",h1b:"Archive",
   sub:"Outside companies: how they make money, the numbers behind them, and what they say they stand for.",
   sReviews:"Reviews",sCats:"Categories in use",sRefresh:"Need refresh",sUpdated:"Last change",
   ph:"Search by company, keyword or number…",help:"Searches English and Ukrainian text. Every word must match. Press / to jump here.",
@@ -9591,7 +9591,7 @@ const UI={
   footL:"Company Review Archive",footR:"Template v2",
   months:"",langSwitch:"Language"},
  uk:{wordmark:"Компанії<em>/Архів</em>",navArchive:"Архів",navMethod:"Метод",
-  kicker:"Огляди компаній / з 2026",h1a:"Компанії",h1b:"Архів",
+  kicker:"Огляди компаній",h1a:"Компанії",h1b:"Архів",
   sub:"Зовнішні компанії: як вони заробляють, які за ними цифри і що вони заявляють про свою суть.",
   sReviews:"Огляди",sCats:"Категорій у роботі",sRefresh:"Потребують оновлення",sUpdated:"Остання зміна",
   ph:"Пошук за компанією, словом чи цифрою…",help:"Шукає в англійському й українському тексті. Усі слова мають збігатися. Натисніть /, щоб перейти сюди.",
@@ -9758,7 +9758,6 @@ function sealSvg(){
 function renderIndex(){
   const cats=new Set(REVIEWS.map(r=>r.category)).size;
   const refresh=REVIEWS.filter(r=>r.status==="refresh").length;
-  const last=REVIEWS.map(r=>r.updated).sort().pop();
   $("#app").innerHTML=`
   <div class="wrap">
     <section class="hero">
@@ -9773,7 +9772,6 @@ function renderIndex(){
       <div class="stat"><b>${pad(REVIEWS.length)}</b><span class="mono">${esc(T("sReviews"))}</span></div>
       <div class="stat"><b>${pad(cats)}</b><span class="mono">${esc(T("sCats"))}</span></div>
       <div class="stat"><b>${pad(refresh)}</b><span class="mono">${esc(T("sRefresh"))}</span></div>
-      <div class="stat"><b style="font-size:24px;line-height:1.3">${esc(fmtDate(last))}</b><span class="mono">${esc(T("sUpdated"))}</span></div>
     </div>
     <div class="searchbar">
       <div class="search">
@@ -9893,7 +9891,6 @@ function cardHtml(r){
     <div class="pills">${statusPill(r.status)}</div>
     <dl>
       <dt>${esc(T("lRev"))}</dt><dd>${esc(fmtRev(r))} ${evTag(r.revenue&&r.revenue.tag)}</dd>
-      <dt>${esc(T("lReviewed"))}</dt><dd>${esc(fmtDate(r.reviewed))}</dd>
     </dl>
   </a></li>`;
 }
@@ -9985,7 +9982,7 @@ function renderReview(r){
       <h1 id="rh" tabindex="-1">${esc(r.name)}</h1>
       <p class="tag">${esc(L(r.tagline))}</p>
       <p class="aka mono">${esc(r.aka)} · <a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url.replace("https://",""))}</a></p>
-      <div class="badges">${statusPill(r.status)}<span class="mono" style="color:var(--mute)">${esc(T("lReviewed"))} ${esc(fmtDate(r.reviewed))} · ${esc(T("rebuilt"))} ${esc(fmtDate(r.updated))}</span></div>
+      <div class="badges">${statusPill(r.status)}</div>
       ${r.status==="refresh"&&r.statusNote?`<p class="statusnote">↻ ${esc(L(r.statusNote))}</p>`:""}
       <div class="kwrow">${r.keywords.map(k=>`<button type="button" data-act="kwgo" data-v="${esc(k.k)}">${esc(L(k))}</button>`).join("")}</div>
     </header>
